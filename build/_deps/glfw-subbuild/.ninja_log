@@ -1,0 +1,21 @@
+# ninja log v7
+3	97	8183850694611596	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	b5791a31cc988cd6
+3	97	8183850694611596	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	b5791a31cc988cd6
+98	2545	8183850719109348	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	28b9aa10af795dd6
+98	2545	8183850719109348	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	28b9aa10af795dd6
+2545	2714	8183850719180769	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	e21959dc20fa5121
+2545	2714	8183850719180769	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	e21959dc20fa5121
+2714	2809	8183850721720689	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	4e71ba80b7b57cc0
+2714	2809	8183850721720689	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	4e71ba80b7b57cc0
+2809	2896	8183850722569412	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	2513f06ca07eb43
+2809	2896	8183850722569412	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	2513f06ca07eb43
+2897	2984	8183850723505155	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	61fb139d82b11376
+2897	2984	8183850723505155	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	61fb139d82b11376
+2984	3074	8183850724390114	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	2dfd7550258c32a5
+2984	3074	8183850724390114	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	2dfd7550258c32a5
+3075	3162	8183850725275146	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	8a82f55a4350b387
+3075	3162	8183850725275146	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	8a82f55a4350b387
+3162	3272	8183850726395281	CMakeFiles/glfw-populate-complete	385e29fb0a45eb7e
+3162	3272	8183850726395281	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	385e29fb0a45eb7e
+3162	3272	8183850726395281	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	385e29fb0a45eb7e
+3162	3272	8183850726395281	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	385e29fb0a45eb7e

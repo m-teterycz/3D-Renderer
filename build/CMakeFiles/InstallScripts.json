@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/user/Desktop/Project/3D Renderer/build/cmake_install.cmake",
+		"C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-build/cmake_install.cmake",
+		"C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-build/src/cmake_install.cmake",
+		"C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

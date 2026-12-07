@@ -1,0 +1,21 @@
+# ninja log v7
+3	77	8183850744731925	glm-populate-prefix/src/glm-populate-stamp/glm-populate-mkdir	8e665a837f3d6538
+3	77	8183850744731925	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-mkdir	8e665a837f3d6538
+77	8086	8183850824816521	glm-populate-prefix/src/glm-populate-stamp/glm-populate-download	c0d56cdfd102df7c
+77	8086	8183850824816521	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-download	c0d56cdfd102df7c
+8086	8273	8183850824890092	glm-populate-prefix/src/glm-populate-stamp/glm-populate-update	18c8266d78955446
+8086	8273	8183850824890092	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-update	18c8266d78955446
+8273	8357	8183850827537853	glm-populate-prefix/src/glm-populate-stamp/glm-populate-patch	682b975154f60de2
+8273	8357	8183850827537853	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-patch	682b975154f60de2
+8357	8438	8183850828354374	glm-populate-prefix/src/glm-populate-stamp/glm-populate-configure	32fd61640f247db5
+8357	8438	8183850828354374	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-configure	32fd61640f247db5
+8438	8514	8183850829113833	glm-populate-prefix/src/glm-populate-stamp/glm-populate-build	7e55c7f1a6fb3c7d
+8438	8514	8183850829113833	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-build	7e55c7f1a6fb3c7d
+8514	8596	8183850829916550	glm-populate-prefix/src/glm-populate-stamp/glm-populate-install	13ec5aae69b25bba
+8514	8596	8183850829916550	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-install	13ec5aae69b25bba
+8597	8678	8183850830746890	glm-populate-prefix/src/glm-populate-stamp/glm-populate-test	c152792ed8ce4595
+8597	8678	8183850830746890	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-test	c152792ed8ce4595
+8678	8797	8183850831927956	CMakeFiles/glm-populate-complete	9c5eac5238856442
+8678	8797	8183850831927956	glm-populate-prefix/src/glm-populate-stamp/glm-populate-done	9c5eac5238856442
+8678	8797	8183850831927956	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/CMakeFiles/glm-populate-complete	9c5eac5238856442
+8678	8797	8183850831927956	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-done	9c5eac5238856442
