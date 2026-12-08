@@ -5,13 +5,41 @@
 #include <GLFW/glfw3.h>
 
 #include <iostream>
+#include <array>
+#include <fstream>
+#include <sstream>
+#include <string>
 
 void framebuffer_size_callback(GLFWwindow* window, int width, int height) {
     glViewport(0, 0, width, height);
 }
 
-int main() {
+std::string read_file(std::string file_path){
+    std::stringstream stream;
+    std::ifstream file(file_path);
 
+    if (!file.is_open()) {
+        std::cout << "Failed to open vertex shader\n";
+    }
+
+    stream << file.rdbuf();
+
+    return stream.str();
+}
+
+void testShaderCompilation(GLuint shader_ID){
+    GLint success;
+    glGetShaderiv(shader_ID, GL_COMPILE_STATUS, &success);
+
+    if (success == GL_TRUE){
+        std::cout << "Compiled successfully." << std::endl;
+    }
+    else{
+        std::cout << "Failed to Compile " << shader_ID; 
+    }
+}
+
+int main() {
     // Initialise GLFW
     if (!glfwInit()) {
         std::cout << "Failed to initialise GLFW\n";
@@ -58,10 +86,87 @@ int main() {
     std::cout << "OpenGL version: "
               << glGetString(GL_VERSION) << '\n'; // just shows gl version
 
+    // TRIANGLE SETUP              
+    std::array<float, 9> vertices = {
+        -0.5f, -0.5f, 0.0f,
+        0.5f, -0.5f, 0.0f,
+        0.0f,  0.5f, 0.0f
+    };
+
+    // VBO actually stores the vertex data itself.
+    unsigned int VBO;
+    glGenBuffers(1, &VBO); // make 1 buffer and VBO will store the address of this VBO
+    glBindBuffer(GL_ARRAY_BUFFER, VBO); // make gl use this specific buffer
+    glBufferData(
+        GL_ARRAY_BUFFER,
+        sizeof(vertices),
+        &vertices,
+        GL_STATIC_DRAW
+    );
+
+    // VAO how to actually interpret the data
+
+    unsigned int VAO;
+    glGenVertexArrays(1, &VAO); // create the info with VAO var as the reference to it.
+    glBindVertexArray(VAO); // specify this is the VAO we r using rn.
+
+    glVertexAttribPointer(
+        0,
+        3,
+        GL_FLOAT,
+        GL_FALSE,
+        3 * sizeof(float),
+        (void*)0
+    ); // specifies attribute location, the number of vals per vertex, data type, should it be normalised, distance in bytes, offset from beginning of buffer
+
+    glEnableVertexAttribArray(0);
+
+    // Read and Create vertex and fragment shader
+    GLuint vertexShader;
+    GLuint fragmentShader;
+    GLuint shaderProgram;
+
+    std::string vertexShaderSource = read_file("shaders/vertex.glsl");
+    std::string fragmentShaderSource = read_file("shaders/fragment.glsl");
+    const char* vertexShaderSourcePtr = vertexShaderSource.c_str();
+    const char* fragmentShaderSourcePtr = fragmentShaderSource.c_str();
+
+    GLuint vertex_shader_ID = glCreateShader(GL_VERTEX_SHADER);
+    GLuint fragment_shader_ID = glCreateShader(GL_FRAGMENT_SHADER);
+
+    glShaderSource(vertex_shader_ID, 1, &vertexShaderSourcePtr, nullptr);
+    glShaderSource(fragment_shader_ID, 1, &fragmentShaderSourcePtr, nullptr);
+
+    glShaderSource(vertexShader, 1, &vertexShaderSourcePtr, nullptr);
+    glShaderSource(fragmentShader, 1, &fragmentShaderSourcePtr, nullptr);
+
+    glCompileShader(vertexShader);
+    glCompileShader(fragmentShader);
+
+    testShaderCompilation(vertex_shader_ID);
+    testShaderCompilation(fragment_shader_ID);
+
+    shaderProgram = glCreateProgram();
+
+    glAttachShader(shaderProgram, vertexShader);
+    glAttachShader(shaderProgram, fragmentShader);
+    glLinkProgram(shaderProgram);
+
+    glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(float), (void*)0); // vertex attribute, data type, normalized, space between two vertices in memory, uh figure out the void thing.
+    glEnableVertexAttribArray(0);
+
+    // Element 
+    
     // Main rendering loop
     while (!glfwWindowShouldClose(window)) { // if clicked x close if not keep running main loop
-
         glClearColor(0.1f, 0.15f, 0.25f, 1.0f); // clears whole scene to just one color
+        if (glfwGetKey(window, GLFW_KEY_ESCAPE) == GLFW_PRESS){
+            break;
+        }
+        if (glfwGetKey(window, GLFW_KEY_UP) == GLFW_PRESS){
+            glClearColor(1.0f, 1.0f, 1.0f, 1.0f);
+        }
+
         glClear(GL_COLOR_BUFFER_BIT); // wipes previouse frame color buffer
 
         glfwSwapBuffers(window); // swaps hidden to visible buffer

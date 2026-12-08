@@ -48,3 +48,7 @@ target_link_libraries(Renderer PRIVATE
     glad
     OpenGL::GL
 )
+
+set_property(TARGET Renderer PROPERTY
+    VS_DEBUGGER_WORKING_DIRECTORY "${CMAKE_SOURCE_DIR}"
+)
