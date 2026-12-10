@@ -1,4 +1,4 @@
-set(CMAKE_CXX_COMPILER "C:/Users/user/Downloads/w64devkit/bin/c++.exe")
+set(CMAKE_CXX_COMPILER "C:/w64devkit/bin/c++.exe")
 set(CMAKE_CXX_COMPILER_ARG1 "")
 set(CMAKE_CXX_COMPILER_ID "GNU")
 set(CMAKE_CXX_COMPILER_VERSION "16.2.0")
@@ -26,14 +26,14 @@ set(CMAKE_CXX_COMPILER_ARCHITECTURE_ID "i386")
 
 
 
-set(CMAKE_AR "C:/Users/user/Downloads/w64devkit/bin/ar.exe")
-set(CMAKE_CXX_COMPILER_AR "C:/Users/user/Downloads/w64devkit/bin/gcc-ar.exe")
-set(CMAKE_RANLIB "C:/Users/user/Downloads/w64devkit/bin/ranlib.exe")
-set(CMAKE_CXX_COMPILER_RANLIB "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib.exe")
-set(CMAKE_LINKER "C:/Users/user/Downloads/w64devkit/bin/ld.exe")
+set(CMAKE_AR "C:/w64devkit/bin/ar.exe")
+set(CMAKE_CXX_COMPILER_AR "C:/w64devkit/bin/gcc-ar.exe")
+set(CMAKE_RANLIB "C:/w64devkit/bin/ranlib.exe")
+set(CMAKE_CXX_COMPILER_RANLIB "C:/w64devkit/bin/gcc-ranlib.exe")
+set(CMAKE_LINKER "C:/w64devkit/bin/ld.exe")
 set(CMAKE_LINKER_LINK "")
 set(CMAKE_LINKER_LLD "")
-set(CMAKE_CXX_COMPILER_LINKER "C:/Users/user/Downloads/w64devkit/bin/ld.exe")
+set(CMAKE_CXX_COMPILER_LINKER "C:/w64devkit/bin/ld.exe")
 set(CMAKE_CXX_COMPILER_LINKER_ARCHITECTURE_FLAGS "-m;i386pe")
 set(CMAKE_CXX_COMPILER_LINKER_ID "GNU")
 set(CMAKE_CXX_COMPILER_LINKER_VERSION "2.47.20260726")
@@ -92,12 +92,12 @@ endif()
 
 
 
-set(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES "C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed;C:/Users/user/Downloads/w64devkit/include")
+set(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES "C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed;C:/w64devkit/include")
 set(CMAKE_CXX_IMPLICIT_LINK_LIBRARIES "stdc++;mingw32;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;mingwex;kernel32")
-set(CMAKE_CXX_IMPLICIT_LINK_DIRECTORIES "C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0;C:/Users/user/Downloads/w64devkit/lib/gcc;C:/Users/user/Downloads/w64devkit/lib")
+set(CMAKE_CXX_IMPLICIT_LINK_DIRECTORIES "C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0;C:/w64devkit/lib/gcc;C:/w64devkit/lib")
 set(CMAKE_CXX_IMPLICIT_LINK_FRAMEWORK_DIRECTORIES "")
 set(CMAKE_CXX_COMPILER_CLANG_RESOURCE_DIR "")
 set(CMAKE_CXX_STANDARD_LIBRARY_INCLUDE_DIRECTORY "")
 
 set(CMAKE_CXX_COMPILER_IMPORT_STD_ERROR_MESSAGE  "")
-set(CMAKE_CXX_STDLIB_MODULES_JSON "C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/libstdc++.modules.json")
+set(CMAKE_CXX_STDLIB_MODULES_JSON "C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/libstdc++.modules.json")

@@ -39,7 +39,7 @@ target_include_directories(glad PUBLIC
 find_package(OpenGL REQUIRED)
 
 add_executable(Renderer
-    src/main.cpp
+    src/main_test.cpp
 )
 
 target_link_libraries(Renderer PRIVATE

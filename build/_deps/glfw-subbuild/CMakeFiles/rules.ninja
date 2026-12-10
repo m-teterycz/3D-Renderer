@@ -23,7 +23,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\Users\user\Downloads\w64devkit\bin\cmake.exe --regenerate-during-build -S"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" -B"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild"
+  command = C:\w64devkit\bin\cmake.exe --regenerate-during-build -S"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" -B"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild"
   description = Re-running CMake...
   generator = 1
 
@@ -32,7 +32,7 @@ rule RERUN_CMAKE
 # Rule for cleaning all built files.
 
 rule CLEAN
-  command = C:\Users\user\Downloads\w64devkit\bin\ninja.exe $FILE_ARG -t clean $TARGETS
+  command = C:\w64devkit\bin\ninja.exe $FILE_ARG -t clean $TARGETS
   description = Cleaning all built files...
 
 
@@ -40,6 +40,6 @@ rule CLEAN
 # Rule for printing all primary targets available.
 
 rule HELP
-  command = C:\Users\user\Downloads\w64devkit\bin\ninja.exe -t targets
+  command = C:\w64devkit\bin\ninja.exe -t targets
   description = All primary targets available:
 

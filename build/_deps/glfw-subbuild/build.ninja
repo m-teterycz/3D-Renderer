@@ -46,7 +46,7 @@ build glfw-populate: phony CMakeFiles\glfw-populate CMakeFiles\glfw-populate-com
 # Utility command for edit_cache
 
 build CMakeFiles\edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\Users\user\Downloads\w64devkit\bin\ccmake.exe -S"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" -B"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\w64devkit\bin\ccmake.exe -S"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" -B"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild""
   DESC = Running CMake cache editor...
   pool = console
   restat = 1
@@ -58,7 +58,7 @@ build edit_cache: phony CMakeFiles\edit_cache.util
 # Utility command for rebuild_cache
 
 build CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe --regenerate-during-build -S"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" -B"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\w64devkit\bin\cmake.exe --regenerate-during-build -S"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" -B"C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild""
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -76,7 +76,7 @@ build CMakeFiles\glfw-populate | ${cmake_ninja_workdir}CMakeFiles\glfw-populate:
 # Custom command for CMakeFiles\glfw-populate-complete
 
 build CMakeFiles\glfw-populate-complete glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-done | ${cmake_ninja_workdir}CMakeFiles\glfw-populate-complete ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-done: CUSTOM_COMMAND glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-install glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-mkdir glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-download glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-update glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-patch glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-configure glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-install glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-test
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E make_directory "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\w64devkit\bin\cmake.exe -E make_directory "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles" && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete" && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done""
   DESC = Completed 'glfw-populate'
   restat = 1
 
@@ -85,7 +85,7 @@ build CMakeFiles\glfw-populate-complete glfw-populate-prefix\src\glfw-populate-s
 # Custom command for glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-build
 
 build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-build | ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-build: CUSTOM_COMMAND glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-configure
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-build" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E echo_append && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-build" && C:\w64devkit\bin\cmake.exe -E echo_append && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build""
   DESC = No build step for 'glfw-populate'
   restat = 1
 
@@ -94,7 +94,7 @@ build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-build | ${cmake
 # Custom command for glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-configure
 
 build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-configure | ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-configure: CUSTOM_COMMAND glfw-populate-prefix\tmp\glfw-populate-cfgcmd.txt glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-patch
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-build" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E echo_append && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-build" && C:\w64devkit\bin\cmake.exe -E echo_append && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure""
   DESC = No configure step for 'glfw-populate'
   restat = 1
 
@@ -103,7 +103,7 @@ build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-configure | ${c
 # Custom command for glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-download
 
 build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-download | ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-download: CUSTOM_COMMAND glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-gitinfo.txt glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-mkdir
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-gitclone.cmake" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps" && C:\w64devkit\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-gitclone.cmake" && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download""
   DESC = Performing download step (git clone) for 'glfw-populate'
   pool = console
   restat = 1
@@ -113,7 +113,7 @@ build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-download | ${cm
 # Custom command for glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-install
 
 build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-install | ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-install: CUSTOM_COMMAND glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-build
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-build" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E echo_append && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-build" && C:\w64devkit\bin\cmake.exe -E echo_append && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install""
   DESC = No install step for 'glfw-populate'
   restat = 1
 
@@ -122,7 +122,7 @@ build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-install | ${cma
 # Custom command for glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-mkdir
 
 build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-mkdir | ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-mkdir: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -Dcfgdir= -P "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-mkdirs.cmake" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\w64devkit\bin\cmake.exe -Dcfgdir= -P "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-mkdirs.cmake" && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir""
   DESC = Creating directories for 'glfw-populate'
   restat = 1
 
@@ -131,7 +131,7 @@ build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-mkdir | ${cmake
 # Custom command for glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-patch
 
 build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-patch | ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-patch: CUSTOM_COMMAND glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-patch-info.txt glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-update
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E echo_append && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-subbuild" && C:\w64devkit\bin\cmake.exe -E echo_append && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch""
   DESC = No patch step for 'glfw-populate'
   pool = console
   restat = 1
@@ -141,7 +141,7 @@ build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-patch | ${cmake
 # Custom command for glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-test
 
 build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-test | ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-test: CUSTOM_COMMAND glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-install
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-build" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E echo_append && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-build" && C:\w64devkit\bin\cmake.exe -E echo_append && C:\w64devkit\bin\cmake.exe -E touch "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test""
   DESC = No test step for 'glfw-populate'
   restat = 1
 
@@ -150,7 +150,7 @@ build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-test | ${cmake_
 # Custom command for glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-update
 
 build glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-update | ${cmake_ninja_workdir}glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-update: CUSTOM_COMMAND glfw-populate-prefix\tmp\glfw-populate-gitupdate.cmake glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-update-info.txt glfw-populate-prefix\src\glfw-populate-stamp\glfw-populate-download
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-src" && C:\Users\user\Downloads\w64devkit\bin\cmake.exe -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-gitupdate.cmake""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D "C:\Users\user\Desktop\Project\3D Renderer\build\_deps\glfw-src" && C:\w64devkit\bin\cmake.exe -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-gitupdate.cmake""
   DESC = Performing update step for 'glfw-populate'
   pool = console
 
@@ -187,14 +187,14 @@ build all: phony glfw-populate
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja C$:\Users\user\Desktop\Project\3D$ Renderer\build\_deps\glfw-subbuild\cmake_install.cmake: RERUN_CMAKE | C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\CMakeGenericSystem.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\PatchInfo.txt.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\RepositoryInfo.txt.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\UpdateInfo.txt.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\cfgcmd.txt.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\gitclone.cmake.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\gitupdate.cmake.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\mkdirs.cmake.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\shared_internal_commands.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\Platform\Windows.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.5.1\CMakeSystem.cmake CMakeLists.txt glfw-populate-prefix\tmp\glfw-populate-mkdirs.cmake
+build build.ninja C$:\Users\user\Desktop\Project\3D$ Renderer\build\_deps\glfw-subbuild\cmake_install.cmake: RERUN_CMAKE | C$:\w64devkit\share\cmake-4.5\Modules\CMakeGenericSystem.cmake C$:\w64devkit\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake C$:\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake C$:\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject.cmake C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\PatchInfo.txt.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\RepositoryInfo.txt.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\UpdateInfo.txt.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\cfgcmd.txt.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\gitclone.cmake.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\gitupdate.cmake.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\mkdirs.cmake.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\shared_internal_commands.cmake C$:\w64devkit\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake C$:\w64devkit\share\cmake-4.5\Modules\Platform\Windows.cmake C$:\w64devkit\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.5.1\CMakeSystem.cmake CMakeLists.txt glfw-populate-prefix\tmp\glfw-populate-mkdirs.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\CMakeGenericSystem.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\PatchInfo.txt.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\RepositoryInfo.txt.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\UpdateInfo.txt.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\cfgcmd.txt.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\gitclone.cmake.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\gitupdate.cmake.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\mkdirs.cmake.in C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\ExternalProject\shared_internal_commands.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\Platform\Windows.cmake C$:\Users\user\Downloads\w64devkit\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.5.1\CMakeSystem.cmake CMakeLists.txt glfw-populate-prefix\tmp\glfw-populate-mkdirs.cmake: phony
+build C$:\w64devkit\share\cmake-4.5\Modules\CMakeGenericSystem.cmake C$:\w64devkit\share\cmake-4.5\Modules\CMakeInitializeConfigs.cmake C$:\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInformation.cmake C$:\w64devkit\share\cmake-4.5\Modules\CMakeSystemSpecificInitialize.cmake C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject.cmake C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\PatchInfo.txt.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\RepositoryInfo.txt.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\UpdateInfo.txt.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\cfgcmd.txt.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\gitclone.cmake.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\gitupdate.cmake.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\mkdirs.cmake.in C$:\w64devkit\share\cmake-4.5\Modules\ExternalProject\shared_internal_commands.cmake C$:\w64devkit\share\cmake-4.5\Modules\Platform\Windows-Initialize.cmake C$:\w64devkit\share\cmake-4.5\Modules\Platform\Windows.cmake C$:\w64devkit\share\cmake-4.5\Modules\Platform\WindowsPaths.cmake CMakeCache.txt CMakeFiles\4.5.1\CMakeSystem.cmake CMakeLists.txt glfw-populate-prefix\tmp\glfw-populate-mkdirs.cmake: phony
 
 
 #############################################

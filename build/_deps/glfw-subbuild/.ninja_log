@@ -1,37 +1,37 @@
 # ninja log v7
-3	97	8183850694611596	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	b5791a31cc988cd6
-3	97	8183850694611596	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	b5791a31cc988cd6
-98	2545	8183850719109348	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	28b9aa10af795dd6
-98	2545	8183850719109348	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	28b9aa10af795dd6
-3	144	8184629568159586	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	e21959dc20fa5121
-3	144	8184629568159586	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	e21959dc20fa5121
-144	209	8184629570173141	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	4e71ba80b7b57cc0
-144	209	8184629570173141	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	4e71ba80b7b57cc0
-210	276	8184629570840667	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	2513f06ca07eb43
-210	276	8184629570840667	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	2513f06ca07eb43
-277	344	8184629571506956	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	61fb139d82b11376
-277	344	8184629571506956	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	61fb139d82b11376
-344	412	8184629572192295	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	2dfd7550258c32a5
-344	412	8184629572192295	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	2dfd7550258c32a5
-412	482	8184629572894108	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	8a82f55a4350b387
-412	482	8184629572894108	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	8a82f55a4350b387
-483	575	8184629573818515	CMakeFiles/glfw-populate-complete	385e29fb0a45eb7e
-483	575	8184629573818515	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	385e29fb0a45eb7e
-483	575	8184629573818515	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	385e29fb0a45eb7e
-483	575	8184629573818515	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	385e29fb0a45eb7e
-3	147	8184630117621705	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	e21959dc20fa5121
-3	147	8184630117621705	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	e21959dc20fa5121
-148	216	8184630119689891	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	4e71ba80b7b57cc0
-148	216	8184630119689891	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	4e71ba80b7b57cc0
-216	285	8184630120386537	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	2513f06ca07eb43
-216	285	8184630120386537	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	2513f06ca07eb43
-285	353	8184630121066820	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	61fb139d82b11376
-285	353	8184630121066820	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	61fb139d82b11376
-353	423	8184630121767620	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	2dfd7550258c32a5
-353	423	8184630121767620	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	2dfd7550258c32a5
-423	496	8184630122492048	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	8a82f55a4350b387
-423	496	8184630122492048	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	8a82f55a4350b387
-496	594	8184630123465174	CMakeFiles/glfw-populate-complete	385e29fb0a45eb7e
-496	594	8184630123465174	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	385e29fb0a45eb7e
-496	594	8184630123465174	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	385e29fb0a45eb7e
-496	594	8184630123465174	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	385e29fb0a45eb7e
+4	109	8186272949854431	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	3de18ec209e4cc79
+4	109	8186272949854431	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	3de18ec209e4cc79
+110	3744	8186272986215764	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	a68ec9eea3d65ed7
+110	3744	8186272986215764	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	a68ec9eea3d65ed7
+3	149	8186408703916527	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	bcfd473c546d323
+3	149	8186408703916527	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	bcfd473c546d323
+150	222	8186408706042396	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	97fa70e226bf21ab
+150	222	8186408706042396	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	97fa70e226bf21ab
+222	292	8186408706749514	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	33dedcb2edddce72
+222	292	8186408706749514	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	33dedcb2edddce72
+293	366	8186408707487772	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	40b9c21eef564bc9
+293	366	8186408707487772	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	40b9c21eef564bc9
+366	439	8186408708213144	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	50d51c396f641159
+366	439	8186408708213144	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	50d51c396f641159
+439	514	8186408708958720	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	aabbcc5d36bc311d
+439	514	8186408708958720	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	aabbcc5d36bc311d
+514	620	8186408710021012	CMakeFiles/glfw-populate-complete	465e2fd761071dd2
+514	620	8186408710021012	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	465e2fd761071dd2
+514	620	8186408710021012	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	465e2fd761071dd2
+514	620	8186408710021012	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	465e2fd761071dd2
+3	153	8186408737599713	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	bcfd473c546d323
+3	153	8186408737599713	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	bcfd473c546d323
+153	222	8186408739734482	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	97fa70e226bf21ab
+153	222	8186408739734482	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	97fa70e226bf21ab
+222	291	8186408740422454	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	33dedcb2edddce72
+222	291	8186408740422454	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	33dedcb2edddce72
+291	381	8186408741298129	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	40b9c21eef564bc9
+291	381	8186408741298129	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	40b9c21eef564bc9
+381	466	8186408742164290	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	50d51c396f641159
+381	466	8186408742164290	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	50d51c396f641159
+466	541	8186408742899091	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	aabbcc5d36bc311d
+466	541	8186408742899091	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	aabbcc5d36bc311d
+541	651	8186408743996491	CMakeFiles/glfw-populate-complete	465e2fd761071dd2
+541	651	8186408743996491	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	465e2fd761071dd2
+541	651	8186408743996491	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	465e2fd761071dd2
+541	651	8186408743996491	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	465e2fd761071dd2

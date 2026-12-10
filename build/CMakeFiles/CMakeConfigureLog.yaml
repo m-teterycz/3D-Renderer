@@ -4,14 +4,14 @@ events:
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
       - "CMakeLists.txt:4 (project)"
     message: |
       The system is: Windows - 10.0.26300 - AMD64
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_MAKE_PROGRAM"
@@ -29,38 +29,30 @@ events:
       - "ninja"
       - "samu"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/ninja-build.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/ninja-build.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/ninja-build"
-      - "C:/Users/user/Downloads/w64devkit/bin/ninja.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/ninja.exe"
+      - "C:/w64devkit/bin/ninja-build.com"
+      - "C:/w64devkit/bin/ninja-build.exe"
+      - "C:/w64devkit/bin/ninja-build"
+      - "C:/w64devkit/bin/ninja.com"
+    found: "C:/w64devkit/bin/ninja.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_C_COMPILER"
@@ -83,38 +75,30 @@ events:
       - "clang"
       - "dpclang"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/cc.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/cc.exe"
+      - "C:/w64devkit/bin/cc.com"
+    found: "C:/w64devkit/bin/cc.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:4 (project)"
     mode: "file"
     variable: "src_in"
@@ -130,30 +114,26 @@ events:
     names:
       - "CMakeCCompilerId.c.in"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/"
-    found: "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerId.c.in"
+      - "C:/w64devkit/share/cmake-4.5/Modules/"
+    found: "C:/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerId.c.in"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:4 (project)"
     message: |
       Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
-      Compiler: C:/Users/user/Downloads/w64devkit/bin/cc.exe 
+      Compiler: C:/w64devkit/bin/cc.exe 
       Build flags: 
       Id flags:  
       
@@ -169,8 +149,8 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_AR"
@@ -186,35 +166,27 @@ events:
     names:
       - "ar"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/ar.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/ar.exe"
+      - "C:/w64devkit/bin/ar.com"
+    found: "C:/w64devkit/bin/ar.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_RANLIB"
@@ -230,35 +202,27 @@ events:
     names:
       - "ranlib"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/ranlib.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/ranlib.exe"
+      - "C:/w64devkit/bin/ranlib.com"
+    found: "C:/w64devkit/bin/ranlib.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_STRIP"
@@ -274,35 +238,27 @@ events:
     names:
       - "strip"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/strip.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/strip.exe"
+      - "C:/w64devkit/bin/strip.com"
+    found: "C:/w64devkit/bin/strip.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_LINKER"
@@ -318,35 +274,27 @@ events:
     names:
       - "ld"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/ld.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/ld.exe"
+      - "C:/w64devkit/bin/ld.com"
+    found: "C:/w64devkit/bin/ld.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_NM"
@@ -362,35 +310,27 @@ events:
     names:
       - "nm"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/nm.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/nm.exe"
+      - "C:/w64devkit/bin/nm.com"
+    found: "C:/w64devkit/bin/nm.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_OBJDUMP"
@@ -406,35 +346,27 @@ events:
     names:
       - "objdump"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/objdump.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/objdump.exe"
+      - "C:/w64devkit/bin/objdump.com"
+    found: "C:/w64devkit/bin/objdump.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_OBJCOPY"
@@ -450,35 +382,27 @@ events:
     names:
       - "objcopy"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/objcopy.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/objcopy.exe"
+      - "C:/w64devkit/bin/objcopy.com"
+    found: "C:/w64devkit/bin/objcopy.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_READELF"
@@ -494,38 +418,30 @@ events:
     names:
       - "readelf"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/readelf.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/readelf.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/readelf"
+      - "C:/w64devkit/bin/readelf.com"
+      - "C:/w64devkit/bin/readelf.exe"
+      - "C:/w64devkit/bin/readelf"
       - "C:/msys64/ucrt64/bin/readelf.com"
     found: "C:/msys64/ucrt64/bin/readelf.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_DLLTOOL"
@@ -541,35 +457,27 @@ events:
     names:
       - "dlltool"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/dlltool.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/dlltool.exe"
+      - "C:/w64devkit/bin/dlltool.com"
+    found: "C:/w64devkit/bin/dlltool.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_ADDR2LINE"
@@ -585,35 +493,27 @@ events:
     names:
       - "addr2line"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/addr2line.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/addr2line.exe"
+      - "C:/w64devkit/bin/addr2line.com"
+    found: "C:/w64devkit/bin/addr2line.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_TAPI"
@@ -629,61 +529,41 @@ events:
     names:
       - "tapi"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/tapi.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/tapi.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/tapi"
+      - "C:/w64devkit/bin/tapi.com"
+      - "C:/w64devkit/bin/tapi.exe"
+      - "C:/w64devkit/bin/tapi"
       - "C:/msys64/ucrt64/bin/tapi.com"
       - "C:/msys64/ucrt64/bin/tapi.exe"
       - "C:/msys64/ucrt64/bin/tapi"
       - "C:/Program Files/WSL/tapi.com"
       - "C:/Program Files/WSL/tapi.exe"
       - "C:/Program Files/WSL/tapi"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/tapi.com"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/tapi.exe"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/tapi"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/tapi.com"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/tapi.exe"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/tapi"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/tapi.com"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/tapi.exe"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/tapi"
-      - "C:/Program Files/Tesseract-OCR/tapi.com"
-      - "C:/Program Files/Tesseract-OCR/tapi.exe"
-      - "C:/Program Files/Tesseract-OCR/tapi"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.com"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.exe"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi.com"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi.exe"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.com"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi.exe"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/tapi"
     found: false
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_C_COMPILER_AR"
@@ -702,44 +582,36 @@ events:
       - "gcc-ar16"
       - "gcc-ar"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.2.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.2.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.2"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar16.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar16.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar16"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/gcc-ar.exe"
+      - "C:/w64devkit/bin/gcc-ar-16.2.com"
+      - "C:/w64devkit/bin/gcc-ar-16.2.exe"
+      - "C:/w64devkit/bin/gcc-ar-16.2"
+      - "C:/w64devkit/bin/gcc-ar-16.com"
+      - "C:/w64devkit/bin/gcc-ar-16.exe"
+      - "C:/w64devkit/bin/gcc-ar-16"
+      - "C:/w64devkit/bin/gcc-ar16.com"
+      - "C:/w64devkit/bin/gcc-ar16.exe"
+      - "C:/w64devkit/bin/gcc-ar16"
+      - "C:/w64devkit/bin/gcc-ar.com"
+    found: "C:/w64devkit/bin/gcc-ar.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_C_COMPILER_RANLIB"
@@ -758,44 +630,36 @@ events:
       - "gcc-ranlib16"
       - "gcc-ranlib"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.2.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.2.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.2"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib16.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib16.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib16"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib.exe"
+      - "C:/w64devkit/bin/gcc-ranlib-16.2.com"
+      - "C:/w64devkit/bin/gcc-ranlib-16.2.exe"
+      - "C:/w64devkit/bin/gcc-ranlib-16.2"
+      - "C:/w64devkit/bin/gcc-ranlib-16.com"
+      - "C:/w64devkit/bin/gcc-ranlib-16.exe"
+      - "C:/w64devkit/bin/gcc-ranlib-16"
+      - "C:/w64devkit/bin/gcc-ranlib16.com"
+      - "C:/w64devkit/bin/gcc-ranlib16.exe"
+      - "C:/w64devkit/bin/gcc-ranlib16"
+      - "C:/w64devkit/bin/gcc-ranlib.com"
+    found: "C:/w64devkit/bin/gcc-ranlib.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_CXX_COMPILER"
@@ -817,30 +681,26 @@ events:
       - "clang++"
       - "dpclang++"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/c++.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/c++.exe"
+      - "C:/w64devkit/bin/c++.com"
+    found: "C:/w64devkit/bin/c++.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:4 (project)"
     mode: "file"
     variable: "src_in"
@@ -856,30 +716,26 @@ events:
     names:
       - "CMakeCXXCompilerId.cpp.in"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/"
-    found: "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerId.cpp.in"
+      - "C:/w64devkit/share/cmake-4.5/Modules/"
+    found: "C:/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
       - "CMakeLists.txt:4 (project)"
     message: |
       Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
-      Compiler: C:/Users/user/Downloads/w64devkit/bin/c++.exe 
+      Compiler: C:/w64devkit/bin/c++.exe 
       Build flags: 
       Id flags:  
       
@@ -895,8 +751,8 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_CXX_COMPILER_AR"
@@ -915,44 +771,36 @@ events:
       - "gcc-ar16"
       - "gcc-ar"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.2.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.2.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.2"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar-16"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar16.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar16.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar16"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ar.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/gcc-ar.exe"
+      - "C:/w64devkit/bin/gcc-ar-16.2.com"
+      - "C:/w64devkit/bin/gcc-ar-16.2.exe"
+      - "C:/w64devkit/bin/gcc-ar-16.2"
+      - "C:/w64devkit/bin/gcc-ar-16.com"
+      - "C:/w64devkit/bin/gcc-ar-16.exe"
+      - "C:/w64devkit/bin/gcc-ar-16"
+      - "C:/w64devkit/bin/gcc-ar16.com"
+      - "C:/w64devkit/bin/gcc-ar16.exe"
+      - "C:/w64devkit/bin/gcc-ar16"
+      - "C:/w64devkit/bin/gcc-ar.com"
+    found: "C:/w64devkit/bin/gcc-ar.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_CXX_COMPILER_RANLIB"
@@ -971,46 +819,38 @@ events:
       - "gcc-ranlib16"
       - "gcc-ranlib"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.2.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.2.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.2"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib-16"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib16.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib16.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib16"
-      - "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/gcc-ranlib.exe"
+      - "C:/w64devkit/bin/gcc-ranlib-16.2.com"
+      - "C:/w64devkit/bin/gcc-ranlib-16.2.exe"
+      - "C:/w64devkit/bin/gcc-ranlib-16.2"
+      - "C:/w64devkit/bin/gcc-ranlib-16.com"
+      - "C:/w64devkit/bin/gcc-ranlib-16.exe"
+      - "C:/w64devkit/bin/gcc-ranlib-16"
+      - "C:/w64devkit/bin/gcc-ranlib16.com"
+      - "C:/w64devkit/bin/gcc-ranlib16.exe"
+      - "C:/w64devkit/bin/gcc-ranlib16"
+      - "C:/w64devkit/bin/gcc-ranlib.com"
+    found: "C:/w64devkit/bin/gcc-ranlib.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Platform/Windows-GNU-C.cmake:2 (__windows_compiler_gnu)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCInformation.cmake:48 (include)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Platform/Windows-GNU-C.cmake:2 (__windows_compiler_gnu)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeCInformation.cmake:48 (include)"
       - "CMakeLists.txt:4 (project)"
     mode: "program"
     variable: "CMAKE_RC_COMPILER"
@@ -1027,59 +867,51 @@ events:
       - "windres"
       - "windres"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Program Files/bin/"
       - "C:/Program Files/sbin/"
       - "C:/Program Files/"
       - "C:/Program Files (x86)/bin/"
       - "C:/Program Files (x86)/sbin/"
       - "C:/Program Files (x86)/"
-      - "C:/Users/user/Downloads/w64devkit/bin/"
-      - "C:/Users/user/Downloads/w64devkit/sbin/"
-      - "C:/Users/user/Downloads/w64devkit/"
+      - "C:/w64devkit/bin/"
+      - "C:/w64devkit/sbin/"
+      - "C:/w64devkit/"
       - "C:/Program Files (x86)/Renderer/bin/"
       - "C:/Program Files (x86)/Renderer/sbin/"
       - "C:/Program Files (x86)/Renderer/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/windres.com"
-    found: "C:/Users/user/Downloads/w64devkit/bin/windres.exe"
+      - "C:/w64devkit/bin/windres.com"
+    found: "C:/w64devkit/bin/windres.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Renderer"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
-        - "C:/Users/user/Downloads/w64devkit"
+        - "C:/w64devkit"
         - "C:/Program Files (x86)/Renderer"
   -
     kind: "try_compile-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:4 (project)"
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-ievde4"
-      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-ievde4"
+      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-3a7x63"
+      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-3a7x63"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -1089,161 +921,161 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-ievde4'
+        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-3a7x63'
         
-        Run Build Command(s): C:/Users/user/Downloads/w64devkit/bin/ninja.exe -v cmTC_962c3
-        [1/2] C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj -c C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): C:/w64devkit/bin/ninja.exe -v cmTC_8ee93
+        [1/2] C:\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj -c C:/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerABI.c
         Using built-in specs.
-        COLLECT_GCC=C:\\Users\\user\\Downloads\\w64devkit\\bin\\gcc.exe
+        COLLECT_GCC=C:\\w64devkit\\bin\\gcc.exe
         Target: i686-w64-mingw32
         Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch=pentium4 --with-fpmath=sse --disable-multilib --target=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --disable-win32-utf8-manifest --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS='-s -Wl,--large-address-aware'
         Thread model: posix
         Supported LTO compression algorithms: zlib
         gcc version 16.2.0 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_962c3.dir/'
-         C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1.exe -quiet -v -iprefix C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -isysroot C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -D_REENTRANT C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_962c3.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=pentium4 -version -o C:\\Users\\user\\AppData\\Local\\Temp\\ccEVLNLj.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_8ee93.dir/'
+         C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_8ee93.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=pentium4 -version -o C:\\Users\\user\\AppData\\Local\\Temp\\ccwLWejk.s
         GNU C23 (GCC) version 16.2.0 (i686-w64-mingw32)
         	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version none
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        ignoring nonexistent directory "C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
-        ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"
-        ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"
-        ignoring nonexistent directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
+        ignoring nonexistent directory "C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"
+        ignoring nonexistent directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
         #include "..." search starts here:
         #include <...> search starts here:
-         C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include
-         C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed
-         C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include
+         C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include
+         C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed
+         C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include
         End of search list.
         Compiler executable checksum: 037a72b05caa52e26ca78c181bab94b6
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_962c3.dir/'
-         C:/Users/user/Downloads/w64devkit/bin/as.exe -v -o CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj C:\\Users\\user\\AppData\\Local\\Temp\\ccEVLNLj.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_8ee93.dir/'
+         C:/w64devkit/bin/as.exe -v -o CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj C:\\Users\\user\\AppData\\Local\\Temp\\ccwLWejk.s
         GNU assembler version 2.47 (i686-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726
-        COMPILER_PATH=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/;C:/Users/user/Downloads/w64devkit/bin/
-        LIBRARY_PATH=C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.'
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe  -v -Wl,-v CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj -o cmTC_962c3.exe -Wl,--out-implib,libcmTC_962c3.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/w64devkit/bin/../libexec/gcc/;C:/w64devkit/bin/
+        LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.'
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\w64devkit\\bin\\cc.exe  -v -Wl,-v CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj -o cmTC_8ee93.exe -Wl,--out-implib,libcmTC_8ee93.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
-        COLLECT_GCC=C:\\Users\\user\\Downloads\\w64devkit\\bin\\gcc.exe
-        COLLECT_LTO_WRAPPER=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe
+        COLLECT_GCC=C:\\w64devkit\\bin\\gcc.exe
+        COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe
         Target: i686-w64-mingw32
         Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch=pentium4 --with-fpmath=sse --disable-multilib --target=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --disable-win32-utf8-manifest --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS='-s -Wl,--large-address-aware'
         Thread model: posix
         Supported LTO compression algorithms: zlib
         gcc version 16.2.0 (GCC) 
-        COMPILER_PATH=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/;C:/Users/user/Downloads/w64devkit/bin/
-        LIBRARY_PATH=C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_962c3.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_962c3.'
-         C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_962c3.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_962c3.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
+        COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/w64devkit/bin/../libexec/gcc/;C:/w64devkit/bin/
+        LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8ee93.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_8ee93.'
+         C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_8ee93.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_8ee93.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
         collect2 version 16.2.0
-        C:/Users/user/Downloads/w64devkit/bin/ld.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_962c3.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_962c3.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
+        C:/w64devkit/bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_8ee93.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_8ee93.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
         GNU ld (GNU Binutils) 2.47.20260726
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_962c3.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_962c3.'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8ee93.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_8ee93.'
         
       exitCode: 0
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:4 (project)"
     message: |
       Parsed C implicit include dir info: rv=done
         found start of include info
         found start of implicit include info
-          add: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
-          add: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
-          add: [C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
+          add: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
+          add: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+          add: [C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
         end of search list found
-        collapse include dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include]
-        collapse include dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
-        collapse include dir [C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include] ==> [C:/Users/user/Downloads/w64devkit/include]
-        implicit include dirs: [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed;C:/Users/user/Downloads/w64devkit/include]
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include]
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+        collapse include dir [C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include] ==> [C:/w64devkit/include]
+        implicit include dirs: [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed;C:/w64devkit/include]
       
       
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:4 (project)"
     message: |
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-ievde4']
+        ignore line: [Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-3a7x63']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/Users/user/Downloads/w64devkit/bin/ninja.exe -v cmTC_962c3]
-        ignore line: [[1/2] C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj -c C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): C:/w64devkit/bin/ninja.exe -v cmTC_8ee93]
+        ignore line: [[1/2] C:\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj -c C:/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=C:\\Users\\user\\Downloads\\w64devkit\\bin\\gcc.exe]
+        ignore line: [COLLECT_GCC=C:\\w64devkit\\bin\\gcc.exe]
         ignore line: [Target: i686-w64-mingw32]
         ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch=pentium4 --with-fpmath=sse --disable-multilib --target=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --disable-win32-utf8-manifest --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS='-s -Wl --large-address-aware']
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 16.2.0 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_962c3.dir/']
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1.exe -quiet -v -iprefix C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -isysroot C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -D_REENTRANT C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_962c3.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=pentium4 -version -o C:\\Users\\user\\AppData\\Local\\Temp\\ccEVLNLj.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_8ee93.dir/']
+        ignore line: [ C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:/w64devkit/share/cmake-4.5/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_8ee93.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=pentium4 -version -o C:\\Users\\user\\AppData\\Local\\Temp\\ccwLWejk.s]
         ignore line: [GNU C23 (GCC) version 16.2.0 (i686-w64-mingw32)]
         ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version none]
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [ignoring nonexistent directory "C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
-        ignore line: [ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"]
-        ignore line: [ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"]
-        ignore line: [ignoring nonexistent directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
+        ignore line: [ignoring nonexistent directory "C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
         ignore line: [#include "..." search starts here:]
         ignore line: [#include <...> search starts here:]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+        ignore line: [ C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 037a72b05caa52e26ca78c181bab94b6]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_962c3.dir/']
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/as.exe -v -o CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj C:\\Users\\user\\AppData\\Local\\Temp\\ccEVLNLj.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_8ee93.dir/']
+        ignore line: [ C:/w64devkit/bin/as.exe -v -o CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj C:\\Users\\user\\AppData\\Local\\Temp\\ccwLWejk.s]
         ignore line: [GNU assembler version 2.47 (i686-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726]
-        ignore line: [COMPILER_PATH=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/]
-        ignore line: [LIBRARY_PATH=C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.']
-        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe  -v -Wl -v CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj -o cmTC_962c3.exe -Wl --out-implib libcmTC_962c3.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/w64devkit/bin/../libexec/gcc/]
+        ignore line: [C:/w64devkit/bin/]
+        ignore line: [LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.']
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\w64devkit\\bin\\cc.exe  -v -Wl -v CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj -o cmTC_8ee93.exe -Wl --out-implib libcmTC_8ee93.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=C:\\Users\\user\\Downloads\\w64devkit\\bin\\gcc.exe]
-        ignore line: [COLLECT_LTO_WRAPPER=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe]
+        ignore line: [COLLECT_GCC=C:\\w64devkit\\bin\\gcc.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe]
         ignore line: [Target: i686-w64-mingw32]
         ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch=pentium4 --with-fpmath=sse --disable-multilib --target=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --disable-win32-utf8-manifest --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS='-s -Wl --large-address-aware']
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 16.2.0 (GCC) ]
-        ignore line: [COMPILER_PATH=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/]
-        ignore line: [LIBRARY_PATH=C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_962c3.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_962c3.']
-        link line: [ C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_962c3.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_962c3.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
-          arg [C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe] ==> ignore
-          arg [--sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit] ==> ignore
+        ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/w64devkit/bin/../libexec/gcc/]
+        ignore line: [C:/w64devkit/bin/]
+        ignore line: [LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_8ee93.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_8ee93.']
+        link line: [ C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_8ee93.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_8ee93.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe] ==> ignore
+          arg [--sysroot=C:/w64devkit/bin/../../w64devkit] ==> ignore
           arg [-m] ==> ignore
           arg [i386pe] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_962c3.exe] ==> skip value of -o
-          arg [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o]
-          arg [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
-          arg [-LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0]
-          arg [-LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc] ==> dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc]
-          arg [-LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib]
-          arg [-LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..]
+          arg [cmTC_8ee93.exe] ==> skip value of -o
+          arg [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o]
+          arg [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
+          arg [-LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0]
+          arg [-LC:/w64devkit/bin/../lib/gcc] ==> dir [C:/w64devkit/bin/../lib/gcc]
+          arg [-LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib]
+          arg [-LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj] ==> ignore
+          arg [CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_962c3.dll.a] ==> ignore
+          arg [libcmTC_8ee93.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -1263,48 +1095,48 @@ events:
           arg [-lmingwex] ==> lib [mingwex]
           arg [-lmsvcrt] ==> lib [msvcrt]
           arg [-lkernel32] ==> lib [kernel32]
-          arg [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
         ignore line: [collect2 version 16.2.0]
-        link line: [C:/Users/user/Downloads/w64devkit/bin/ld.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_962c3.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_962c3.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/Users/user/Downloads/w64devkit/bin/ld.exe]
-        link line: [C:/Users/user/Downloads/w64devkit/bin/ld.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_962c3.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_962c3.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pe]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/ld.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_962c3.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_962c3.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_962c3.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
-        linker tool for 'C': C:/Users/user/Downloads/w64devkit/bin/ld.exe -m;i386pe
+        link line: [C:/w64devkit/bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_8ee93.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_8ee93.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/w64devkit/bin/ld.exe]
+        link line: [C:/w64devkit/bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_8ee93.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_8ee93.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pe]
+        ignore line: [C:/w64devkit/bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_8ee93.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_8ee93.dir/CMakeCCompilerABI.c.obj --out-implib libcmTC_8ee93.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        linker tool for 'C': C:/w64devkit/bin/ld.exe -m;i386pe
         remove lib [msvcrt]
         remove lib [msvcrt]
-        collapse obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> [C:/Users/user/Downloads/w64devkit/lib/crt2.o]
-        collapse obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
-        collapse obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
-        collapse library dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0]
-        collapse library dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc]
-        collapse library dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> [C:/Users/user/Downloads/w64devkit/lib]
-        collapse library dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> [C:/Users/user/Downloads/w64devkit/lib]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> [C:/w64devkit/lib/crt2.o]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        collapse library dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0]
+        collapse library dir [C:/w64devkit/bin/../lib/gcc] ==> [C:/w64devkit/lib/gcc]
+        collapse library dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> [C:/w64devkit/lib]
+        collapse library dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> [C:/w64devkit/lib]
         implicit libs: [mingw32;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;mingwex;kernel32]
-        implicit objs: [C:/Users/user/Downloads/w64devkit/lib/crt2.o;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
-        implicit dirs: [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0;C:/Users/user/Downloads/w64devkit/lib/gcc;C:/Users/user/Downloads/w64devkit/lib]
+        implicit objs: [C:/w64devkit/lib/crt2.o;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        implicit dirs: [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0;C:/w64devkit/lib/gcc;C:/w64devkit/lib]
         implicit fwks: []
       
       
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:4 (project)"
     message: |
-      Running the C compiler's linker: "C:/Users/user/Downloads/w64devkit/bin/ld.exe" "-v"
+      Running the C compiler's linker: "C:/w64devkit/bin/ld.exe" "-v"
       GNU ld (GNU Binutils) 2.47.20260726
   -
     kind: "try_compile-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:4 (project)"
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5sgajv"
-      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5sgajv"
+      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-bastse"
+      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-bastse"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1315,179 +1147,179 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5sgajv'
+        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-bastse'
         
-        Run Build Command(s): C:/Users/user/Downloads/w64devkit/bin/ninja.exe -v cmTC_d48d5
-        [1/2] C:\\Users\\user\\Downloads\\w64devkit\\bin\\c++.exe   -v -o CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj -c C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): C:/w64devkit/bin/ninja.exe -v cmTC_bae03
+        [1/2] C:\\w64devkit\\bin\\c++.exe   -v -o CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj -c C:/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
-        COLLECT_GCC=C:\\Users\\user\\Downloads\\w64devkit\\bin\\g++.exe
+        COLLECT_GCC=C:\\w64devkit\\bin\\g++.exe
         Target: i686-w64-mingw32
         Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch=pentium4 --with-fpmath=sse --disable-multilib --target=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --disable-win32-utf8-manifest --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS='-s -Wl,--large-address-aware'
         Thread model: posix
         Supported LTO compression algorithms: zlib
         gcc version 16.2.0 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_d48d5.dir/'
-         C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -isysroot C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -D_REENTRANT C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_d48d5.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=pentium4 -version -o C:\\Users\\user\\AppData\\Local\\Temp\\ccGYDA4X.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_bae03.dir/'
+         C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_bae03.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=pentium4 -version -o C:\\Users\\user\\AppData\\Local\\Temp\\ccdRlGOB.s
         GNU C++20 (GCC) version 16.2.0 (i686-w64-mingw32)
         	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version none
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        ignoring nonexistent directory "C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
-        ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++"
-        ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32"
-        ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward"
-        ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"
-        ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"
-        ignoring nonexistent directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
+        ignoring nonexistent directory "C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"
+        ignoring nonexistent directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"
         #include "..." search starts here:
         #include <...> search starts here:
-         C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++
-         C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32
-         C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward
-         C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include
-         C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed
-         C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include
+         C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++
+         C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32
+         C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward
+         C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include
+         C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed
+         C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include
         End of search list.
         Compiler executable checksum: 110982265e2959f433202f5bfc3e377d
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_d48d5.dir/'
-         C:/Users/user/Downloads/w64devkit/bin/as.exe -v -o CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\user\\AppData\\Local\\Temp\\ccGYDA4X.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_bae03.dir/'
+         C:/w64devkit/bin/as.exe -v -o CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\user\\AppData\\Local\\Temp\\ccdRlGOB.s
         GNU assembler version 2.47 (i686-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726
-        COMPILER_PATH=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/;C:/Users/user/Downloads/w64devkit/bin/
-        LIBRARY_PATH=C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.'
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\user\\Downloads\\w64devkit\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_d48d5.exe -Wl,--out-implib,libcmTC_d48d5.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/w64devkit/bin/../libexec/gcc/;C:/w64devkit/bin/
+        LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\w64devkit\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_bae03.exe -Wl,--out-implib,libcmTC_bae03.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
-        COLLECT_GCC=C:\\Users\\user\\Downloads\\w64devkit\\bin\\g++.exe
-        COLLECT_LTO_WRAPPER=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe
+        COLLECT_GCC=C:\\w64devkit\\bin\\g++.exe
+        COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe
         Target: i686-w64-mingw32
         Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch=pentium4 --with-fpmath=sse --disable-multilib --target=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --disable-win32-utf8-manifest --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS='-s -Wl,--large-address-aware'
         Thread model: posix
         Supported LTO compression algorithms: zlib
         gcc version 16.2.0 (GCC) 
-        COMPILER_PATH=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/;C:/Users/user/Downloads/w64devkit/bin/
-        LIBRARY_PATH=C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d48d5.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_d48d5.'
-         C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_d48d5.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_d48d5.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
+        COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/;C:/w64devkit/bin/../libexec/gcc/;C:/w64devkit/bin/
+        LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bae03.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_bae03.'
+         C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_bae03.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_bae03.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
         collect2 version 16.2.0
-        C:/Users/user/Downloads/w64devkit/bin/ld.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_d48d5.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_d48d5.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
+        C:/w64devkit/bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_bae03.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_bae03.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o
         GNU ld (GNU Binutils) 2.47.20260726
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d48d5.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_d48d5.'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bae03.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_bae03.'
         
       exitCode: 0
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:4 (project)"
     message: |
       Parsed CXX implicit include dir info: rv=done
         found start of include info
         found start of implicit include info
-          add: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++]
-          add: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32]
-          add: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward]
-          add: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
-          add: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
-          add: [C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
+          add: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++]
+          add: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32]
+          add: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward]
+          add: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
+          add: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+          add: [C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
         end of search list found
-        collapse include dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++]
-        collapse include dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32]
-        collapse include dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward]
-        collapse include dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include]
-        collapse include dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
-        collapse include dir [C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include] ==> [C:/Users/user/Downloads/w64devkit/include]
-        implicit include dirs: [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed;C:/Users/user/Downloads/w64devkit/include]
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++]
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32]
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward]
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include]
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+        collapse include dir [C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include] ==> [C:/w64devkit/include]
+        implicit include dirs: [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/include-fixed;C:/w64devkit/include]
       
       
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:4 (project)"
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-5sgajv']
+        ignore line: [Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-bastse']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/Users/user/Downloads/w64devkit/bin/ninja.exe -v cmTC_d48d5]
-        ignore line: [[1/2] C:\\Users\\user\\Downloads\\w64devkit\\bin\\c++.exe   -v -o CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj -c C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): C:/w64devkit/bin/ninja.exe -v cmTC_bae03]
+        ignore line: [[1/2] C:\\w64devkit\\bin\\c++.exe   -v -o CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj -c C:/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=C:\\Users\\user\\Downloads\\w64devkit\\bin\\g++.exe]
+        ignore line: [COLLECT_GCC=C:\\w64devkit\\bin\\g++.exe]
         ignore line: [Target: i686-w64-mingw32]
         ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch=pentium4 --with-fpmath=sse --disable-multilib --target=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --disable-win32-utf8-manifest --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS='-s -Wl --large-address-aware']
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 16.2.0 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_d48d5.dir/']
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -isysroot C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -D_REENTRANT C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_d48d5.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=pentium4 -version -o C:\\Users\\user\\AppData\\Local\\Temp\\ccGYDA4X.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_bae03.dir/']
+        ignore line: [ C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:/w64devkit/share/cmake-4.5/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_bae03.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=pentium4 -version -o C:\\Users\\user\\AppData\\Local\\Temp\\ccdRlGOB.s]
         ignore line: [GNU C++20 (GCC) version 16.2.0 (i686-w64-mingw32)]
         ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version none]
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [ignoring nonexistent directory "C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
-        ignore line: [ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++"]
-        ignore line: [ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32"]
-        ignore line: [ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward"]
-        ignore line: [ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"]
-        ignore line: [ignoring duplicate directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"]
-        ignore line: [ignoring nonexistent directory "C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
+        ignore line: [ignoring nonexistent directory "C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../i686-w64-mingw32/include"]
         ignore line: [#include "..." search starts here:]
         ignore line: [#include <...> search starts here:]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
-        ignore line: [ C:/Users/user/Downloads/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/i686-w64-mingw32]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include/c++/backward]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/include-fixed]
+        ignore line: [ C:/w64devkit/lib/gcc/../../lib/gcc/i686-w64-mingw32/16.2.0/../../../../include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 110982265e2959f433202f5bfc3e377d]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_d48d5.dir/']
-        ignore line: [ C:/Users/user/Downloads/w64devkit/bin/as.exe -v -o CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\user\\AppData\\Local\\Temp\\ccGYDA4X.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_bae03.dir/']
+        ignore line: [ C:/w64devkit/bin/as.exe -v -o CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\user\\AppData\\Local\\Temp\\ccdRlGOB.s]
         ignore line: [GNU assembler version 2.47 (i686-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726]
-        ignore line: [COMPILER_PATH=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/]
-        ignore line: [LIBRARY_PATH=C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\user\\Downloads\\w64devkit\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_d48d5.exe -Wl --out-implib libcmTC_d48d5.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/w64devkit/bin/../libexec/gcc/]
+        ignore line: [C:/w64devkit/bin/]
+        ignore line: [LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=pentium4' '-dumpdir' 'CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\w64devkit\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_bae03.exe -Wl --out-implib libcmTC_bae03.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=C:\\Users\\user\\Downloads\\w64devkit\\bin\\g++.exe]
-        ignore line: [COLLECT_LTO_WRAPPER=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe]
+        ignore line: [COLLECT_GCC=C:\\w64devkit\\bin\\g++.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/lto-wrapper.exe]
         ignore line: [Target: i686-w64-mingw32]
         ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --with-arch=pentium4 --with-fpmath=sse --disable-multilib --target=i686-w64-mingw32 --host=i686-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-nls --disable-win32-registry --disable-win32-utf8-manifest --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS='-s -Wl --large-address-aware']
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 16.2.0 (GCC) ]
-        ignore line: [COMPILER_PATH=C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/]
-        ignore line: [LIBRARY_PATH=C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d48d5.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_d48d5.']
-        link line: [ C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_d48d5.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_d48d5.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
-          arg [C:/Users/user/Downloads/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe] ==> ignore
-          arg [--sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit] ==> ignore
+        ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/w64devkit/bin/../libexec/gcc/]
+        ignore line: [C:/w64devkit/bin/]
+        ignore line: [LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_bae03.exe' '-mtune=generic' '-march=pentium4' '-dumpdir' 'cmTC_bae03.']
+        link line: [ C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_bae03.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_bae03.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/w64devkit/bin/../libexec/gcc/i686-w64-mingw32/16.2.0/collect2.exe] ==> ignore
+          arg [--sysroot=C:/w64devkit/bin/../../w64devkit] ==> ignore
           arg [-m] ==> ignore
           arg [i386pe] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_d48d5.exe] ==> skip value of -o
-          arg [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o]
-          arg [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
-          arg [-LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0]
-          arg [-LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc] ==> dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc]
-          arg [-LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib]
-          arg [-LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..]
+          arg [cmTC_bae03.exe] ==> skip value of -o
+          arg [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o]
+          arg [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
+          arg [-LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0]
+          arg [-LC:/w64devkit/bin/../lib/gcc] ==> dir [C:/w64devkit/bin/../lib/gcc]
+          arg [-LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib]
+          arg [-LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_d48d5.dll.a] ==> ignore
+          arg [libcmTC_bae03.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -1508,46 +1340,46 @@ events:
           arg [-lmingwex] ==> lib [mingwex]
           arg [-lmsvcrt] ==> lib [msvcrt]
           arg [-lkernel32] ==> lib [kernel32]
-          arg [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+          arg [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
         ignore line: [collect2 version 16.2.0]
-        link line: [C:/Users/user/Downloads/w64devkit/bin/ld.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_d48d5.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_d48d5.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/Users/user/Downloads/w64devkit/bin/ld.exe]
-        link line: [C:/Users/user/Downloads/w64devkit/bin/ld.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_d48d5.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_d48d5.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pe]
-        ignore line: [C:/Users/user/Downloads/w64devkit/bin/ld.exe --sysroot=C:/Users/user/Downloads/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_d48d5.exe C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_d48d5.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_d48d5.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
-        linker tool for 'CXX': C:/Users/user/Downloads/w64devkit/bin/ld.exe -m;i386pe
+        link line: [C:/w64devkit/bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_bae03.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_bae03.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/w64devkit/bin/ld.exe]
+        link line: [C:/w64devkit/bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_bae03.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_bae03.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pe]
+        ignore line: [C:/w64devkit/bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pe -Bdynamic -o cmTC_bae03.exe C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../.. -v CMakeFiles/cmTC_bae03.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_bae03.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        linker tool for 'CXX': C:/w64devkit/bin/ld.exe -m;i386pe
         remove lib [msvcrt]
         remove lib [msvcrt]
-        collapse obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> [C:/Users/user/Downloads/w64devkit/lib/crt2.o]
-        collapse obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
-        collapse obj [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
-        collapse library dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0]
-        collapse library dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc] ==> [C:/Users/user/Downloads/w64devkit/lib/gcc]
-        collapse library dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> [C:/Users/user/Downloads/w64devkit/lib]
-        collapse library dir [C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> [C:/Users/user/Downloads/w64devkit/lib]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> [C:/w64devkit/lib/crt2.o]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/crtend.o] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        collapse library dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0] ==> [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0]
+        collapse library dir [C:/w64devkit/bin/../lib/gcc] ==> [C:/w64devkit/lib/gcc]
+        collapse library dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../../../lib] ==> [C:/w64devkit/lib]
+        collapse library dir [C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/../../..] ==> [C:/w64devkit/lib]
         implicit libs: [stdc++;mingw32;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;mingwex;kernel32]
-        implicit objs: [C:/Users/user/Downloads/w64devkit/lib/crt2.o;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o;C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
-        implicit dirs: [C:/Users/user/Downloads/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0;C:/Users/user/Downloads/w64devkit/lib/gcc;C:/Users/user/Downloads/w64devkit/lib]
+        implicit objs: [C:/w64devkit/lib/crt2.o;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtbegin.o;C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0/crtend.o]
+        implicit dirs: [C:/w64devkit/lib/gcc/i686-w64-mingw32/16.2.0;C:/w64devkit/lib/gcc;C:/w64devkit/lib]
         implicit fwks: []
       
       
   -
     kind: "message-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
       - "CMakeLists.txt:4 (project)"
     message: |
-      Running the CXX compiler's linker: "C:/Users/user/Downloads/w64devkit/bin/ld.exe" "-v"
+      Running the CXX compiler's linker: "C:/w64devkit/bin/ld.exe" "-v"
       GNU ld (GNU Binutils) 2.47.20260726
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FindGit.cmake:111 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:1889 (find_package)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2160 (cmake_language)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FindGit.cmake:111 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:1889 (find_package)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2160 (cmake_language)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
       - "CMakeLists.txt:29 (FetchContent_MakeAvailable)"
     mode: "program"
     variable: "GIT_EXECUTABLE"
@@ -1564,56 +1396,40 @@ events:
       - "git.cmd"
       - "git"
     candidate_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/"
+      - "C:/w64devkit/bin/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Program Files/WSL/"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Program Files/Tesseract-OCR/"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
       - "C:/Program Files/bin/"
       - "C:/Program Files/sbin/"
       - "C:/Program Files/"
       - "C:/Program Files (x86)/bin/"
       - "C:/Program Files (x86)/sbin/"
       - "C:/Program Files (x86)/"
-      - "C:/Users/user/Downloads/w64devkit/bin/"
-      - "C:/Users/user/Downloads/w64devkit/sbin/"
-      - "C:/Users/user/Downloads/w64devkit/"
+      - "C:/w64devkit/bin/"
+      - "C:/w64devkit/sbin/"
+      - "C:/w64devkit/"
       - "C:/Program Files (x86)/Renderer/bin/"
       - "C:/Program Files (x86)/Renderer/sbin/"
       - "C:/Program Files (x86)/Renderer/"
       - "C:/Users/user/AppData/Local/Atlassian/SourceTree/git_local/bin/"
     searched_directories:
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd"
+      - "C:/w64devkit/bin/git.cmd.com"
+      - "C:/w64devkit/bin/git.cmd.exe"
+      - "C:/w64devkit/bin/git.cmd"
       - "C:/msys64/ucrt64/bin/git.cmd.com"
       - "C:/msys64/ucrt64/bin/git.cmd.exe"
       - "C:/msys64/ucrt64/bin/git.cmd"
       - "C:/Program Files/WSL/git.cmd.com"
       - "C:/Program Files/WSL/git.cmd.exe"
       - "C:/Program Files/WSL/git.cmd"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/git.cmd.com"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/git.cmd.exe"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/git.cmd"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/git.cmd.com"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/git.cmd.exe"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/git.cmd"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.com"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.exe"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd"
-      - "C:/Program Files/Tesseract-OCR/git.cmd.com"
-      - "C:/Program Files/Tesseract-OCR/git.cmd.exe"
-      - "C:/Program Files/Tesseract-OCR/git.cmd"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd.com"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd.exe"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git.cmd.com"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git.cmd.exe"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git.cmd"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd.com"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd.exe"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.cmd"
       - "C:/Program Files/bin/git.cmd.com"
       - "C:/Program Files/bin/git.cmd.exe"
       - "C:/Program Files/bin/git.cmd"
@@ -1632,15 +1448,15 @@ events:
       - "C:/Program Files (x86)/git.cmd.com"
       - "C:/Program Files (x86)/git.cmd.exe"
       - "C:/Program Files (x86)/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/git.cmd"
+      - "C:/w64devkit/bin/git.cmd.com"
+      - "C:/w64devkit/bin/git.cmd.exe"
+      - "C:/w64devkit/bin/git.cmd"
+      - "C:/w64devkit/sbin/git.cmd.com"
+      - "C:/w64devkit/sbin/git.cmd.exe"
+      - "C:/w64devkit/sbin/git.cmd"
+      - "C:/w64devkit/git.cmd.com"
+      - "C:/w64devkit/git.cmd.exe"
+      - "C:/w64devkit/git.cmd"
       - "C:/Program Files (x86)/Renderer/bin/git.cmd.com"
       - "C:/Program Files (x86)/Renderer/bin/git.cmd.exe"
       - "C:/Program Files (x86)/Renderer/bin/git.cmd"
@@ -1653,33 +1469,21 @@ events:
       - "C:/Users/user/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.com"
       - "C:/Users/user/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.exe"
       - "C:/Users/user/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/git"
+      - "C:/w64devkit/bin/git.com"
+      - "C:/w64devkit/bin/git.exe"
+      - "C:/w64devkit/bin/git"
       - "C:/msys64/ucrt64/bin/git.com"
       - "C:/msys64/ucrt64/bin/git.exe"
       - "C:/msys64/ucrt64/bin/git"
       - "C:/Program Files/WSL/git.com"
       - "C:/Program Files/WSL/git.exe"
       - "C:/Program Files/WSL/git"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/git.com"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/git.exe"
-      - "C:/Users/user/AppData/Local/Programs/Python/Launcher/git"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/git.com"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/git.exe"
-      - "C:/Users/user/AppData/Local/Microsoft/WindowsApps/git"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/git.com"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/git.exe"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/git"
-      - "C:/Program Files/Tesseract-OCR/git.com"
-      - "C:/Program Files/Tesseract-OCR/git.exe"
-      - "C:/Program Files/Tesseract-OCR/git"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.com"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.exe"
-      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git.com"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git.exe"
       - "C:/Users/user/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/git"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.com"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git.exe"
+      - "C:/Users/user/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/git"
       - "C:/Program Files/bin/git.com"
       - "C:/Program Files/bin/git.exe"
       - "C:/Program Files/bin/git"
@@ -1698,15 +1502,15 @@ events:
       - "C:/Program Files (x86)/git.com"
       - "C:/Program Files (x86)/git.exe"
       - "C:/Program Files (x86)/git"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/git"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git.com"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git.exe"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git"
-      - "C:/Users/user/Downloads/w64devkit/git.com"
-      - "C:/Users/user/Downloads/w64devkit/git.exe"
-      - "C:/Users/user/Downloads/w64devkit/git"
+      - "C:/w64devkit/bin/git.com"
+      - "C:/w64devkit/bin/git.exe"
+      - "C:/w64devkit/bin/git"
+      - "C:/w64devkit/sbin/git.com"
+      - "C:/w64devkit/sbin/git.exe"
+      - "C:/w64devkit/sbin/git"
+      - "C:/w64devkit/git.com"
+      - "C:/w64devkit/git.exe"
+      - "C:/w64devkit/git"
       - "C:/Program Files (x86)/Renderer/bin/git.com"
       - "C:/Program Files (x86)/Renderer/bin/git.exe"
       - "C:/Program Files (x86)/Renderer/bin/git"
@@ -1722,31 +1526,27 @@ events:
     found: false
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Renderer"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
-        - "C:/Users/user/Downloads/w64devkit"
+        - "C:/w64devkit"
         - "C:/Program Files (x86)/Renderer"
   -
     kind: "find-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FindGit.cmake:122 (find_program)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:1889 (find_package)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2160 (cmake_language)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FindGit.cmake:122 (find_program)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:1889 (find_package)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:1622 (__FetchContent_populateSubbuild)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2160:EVAL:2 (__FetchContent_doPopulation)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2160 (cmake_language)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FetchContent.cmake:2401 (__FetchContent_Populate)"
       - "CMakeLists.txt:29 (FetchContent_MakeAvailable)"
     mode: "program"
     variable: "GIT_EXECUTABLE"
@@ -1781,15 +1581,15 @@ events:
       - "C:/Program Files (x86)/Git/cmd/"
       - "C:/Program Files (x86)/Git/bin/"
       - "C:/Program Files (x86)/"
-      - "C:/Users/user/Downloads/w64devkit/bin/Git/cmd/"
-      - "C:/Users/user/Downloads/w64devkit/bin/Git/bin/"
-      - "C:/Users/user/Downloads/w64devkit/bin/"
-      - "C:/Users/user/Downloads/w64devkit/sbin/Git/cmd/"
-      - "C:/Users/user/Downloads/w64devkit/sbin/Git/bin/"
-      - "C:/Users/user/Downloads/w64devkit/sbin/"
-      - "C:/Users/user/Downloads/w64devkit/Git/cmd/"
-      - "C:/Users/user/Downloads/w64devkit/Git/bin/"
-      - "C:/Users/user/Downloads/w64devkit/"
+      - "C:/w64devkit/bin/Git/cmd/"
+      - "C:/w64devkit/bin/Git/bin/"
+      - "C:/w64devkit/bin/"
+      - "C:/w64devkit/sbin/Git/cmd/"
+      - "C:/w64devkit/sbin/Git/bin/"
+      - "C:/w64devkit/sbin/"
+      - "C:/w64devkit/Git/cmd/"
+      - "C:/w64devkit/Git/bin/"
+      - "C:/w64devkit/"
       - "C:/Program Files (x86)/Renderer/bin/Git/cmd/"
       - "C:/Program Files (x86)/Renderer/bin/Git/bin/"
       - "C:/Program Files (x86)/Renderer/bin/"
@@ -1854,33 +1654,33 @@ events:
       - "C:/Program Files (x86)/git.cmd.com"
       - "C:/Program Files (x86)/git.cmd.exe"
       - "C:/Program Files (x86)/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/bin/Git/cmd/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/Git/cmd/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/Git/cmd/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/bin/Git/bin/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/Git/bin/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/Git/bin/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/bin/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/sbin/Git/cmd/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/sbin/Git/cmd/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/sbin/Git/cmd/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/sbin/Git/bin/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/sbin/Git/bin/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/sbin/Git/bin/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/sbin/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/Git/cmd/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/Git/cmd/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/Git/cmd/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/Git/bin/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/Git/bin/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/Git/bin/git.cmd"
-      - "C:/Users/user/Downloads/w64devkit/git.cmd.com"
-      - "C:/Users/user/Downloads/w64devkit/git.cmd.exe"
-      - "C:/Users/user/Downloads/w64devkit/git.cmd"
+      - "C:/w64devkit/bin/Git/cmd/git.cmd.com"
+      - "C:/w64devkit/bin/Git/cmd/git.cmd.exe"
+      - "C:/w64devkit/bin/Git/cmd/git.cmd"
+      - "C:/w64devkit/bin/Git/bin/git.cmd.com"
+      - "C:/w64devkit/bin/Git/bin/git.cmd.exe"
+      - "C:/w64devkit/bin/Git/bin/git.cmd"
+      - "C:/w64devkit/bin/git.cmd.com"
+      - "C:/w64devkit/bin/git.cmd.exe"
+      - "C:/w64devkit/bin/git.cmd"
+      - "C:/w64devkit/sbin/Git/cmd/git.cmd.com"
+      - "C:/w64devkit/sbin/Git/cmd/git.cmd.exe"
+      - "C:/w64devkit/sbin/Git/cmd/git.cmd"
+      - "C:/w64devkit/sbin/Git/bin/git.cmd.com"
+      - "C:/w64devkit/sbin/Git/bin/git.cmd.exe"
+      - "C:/w64devkit/sbin/Git/bin/git.cmd"
+      - "C:/w64devkit/sbin/git.cmd.com"
+      - "C:/w64devkit/sbin/git.cmd.exe"
+      - "C:/w64devkit/sbin/git.cmd"
+      - "C:/w64devkit/Git/cmd/git.cmd.com"
+      - "C:/w64devkit/Git/cmd/git.cmd.exe"
+      - "C:/w64devkit/Git/cmd/git.cmd"
+      - "C:/w64devkit/Git/bin/git.cmd.com"
+      - "C:/w64devkit/Git/bin/git.cmd.exe"
+      - "C:/w64devkit/Git/bin/git.cmd"
+      - "C:/w64devkit/git.cmd.com"
+      - "C:/w64devkit/git.cmd.exe"
+      - "C:/w64devkit/git.cmd"
       - "C:/Program Files (x86)/Renderer/bin/Git/cmd/git.cmd.com"
       - "C:/Program Files (x86)/Renderer/bin/Git/cmd/git.cmd.exe"
       - "C:/Program Files (x86)/Renderer/bin/Git/cmd/git.cmd"
@@ -1930,37 +1730,33 @@ events:
     found: "C:/Program Files/Git/cmd/git.exe"
     search_context:
       ENV{PATH}:
-        - "C:\\Users\\user\\Downloads\\w64devkit\\bin"
+        - "C:\\w64devkit\\bin"
         - "C:\\msys64\\ucrt64\\bin"
         - "C:\\Program Files\\WSL\\"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Program Files\\Tesseract-OCR"
-        - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
+        - "C:\\w64devkit\\bin"
         - "c:\\Users\\user\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
         - "C:\\Users\\user\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Renderer"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
-        - "C:/Users/user/Downloads/w64devkit"
+        - "C:/w64devkit"
         - "C:/Program Files (x86)/Renderer"
   -
     kind: "try_compile-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/FindThreads.cmake:226 (_threads_check_libc)"
       - "build/_deps/glfw-src/CMakeLists.txt:60 (find_package)"
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-fainlk"
-      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-fainlk"
+      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-b3vooy"
+      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-b3vooy"
     cmakeVariables:
-      CMAKE_CXX_STDLIB_MODULES_JSON: "C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/libstdc++.modules.json"
+      CMAKE_CXX_STDLIB_MODULES_JSON: "C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/libstdc++.modules.json"
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
       CMAKE_EXE_LINKER_FLAGS: ""
@@ -1969,25 +1765,25 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-fainlk'
+        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-b3vooy'
         
-        Run Build Command(s): C:/Users/user/Downloads/w64devkit/bin/ninja.exe -v cmTC_405ac
-        [1/2] C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_405ac.dir/src.c.obj -c "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-fainlk/src.c"
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe   CMakeFiles/cmTC_405ac.dir/src.c.obj -o cmTC_405ac.exe -Wl,--out-implib,libcmTC_405ac.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        Run Build Command(s): C:/w64devkit/bin/ninja.exe -v cmTC_ff463
+        [1/2] C:\\w64devkit\\bin\\cc.exe -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_ff463.dir/src.c.obj -c "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-b3vooy/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\w64devkit\\bin\\cc.exe   CMakeFiles/cmTC_ff463.dir/src.c.obj -o cmTC_ff463.exe -Wl,--out-implib,libcmTC_ff463.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
         
       exitCode: 0
   -
     kind: "try_compile-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
       - "build/_deps/glfw-src/src/CMakeLists.txt:274 (check_include_file)"
     checks:
       - "Looking for dinput.h"
     directories:
-      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wpe9r4"
-      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wpe9r4"
+      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wpckmd"
+      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wpckmd"
     cmakeVariables:
-      CMAKE_CXX_STDLIB_MODULES_JSON: "C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/libstdc++.modules.json"
+      CMAKE_CXX_STDLIB_MODULES_JSON: "C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/libstdc++.modules.json"
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
       CMAKE_EXE_LINKER_FLAGS: ""
@@ -1996,25 +1792,25 @@ events:
       variable: "DINPUT_H_FOUND"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wpe9r4'
+        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wpckmd'
         
-        Run Build Command(s): C:/Users/user/Downloads/w64devkit/bin/ninja.exe -v cmTC_69c7a
-        [1/2] C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe    -o CMakeFiles/cmTC_69c7a.dir/CheckIncludeFile.c.obj -c "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wpe9r4/CheckIncludeFile.c"
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe   CMakeFiles/cmTC_69c7a.dir/CheckIncludeFile.c.obj -o cmTC_69c7a.exe -Wl,--out-implib,libcmTC_69c7a.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        Run Build Command(s): C:/w64devkit/bin/ninja.exe -v cmTC_ad16f
+        [1/2] C:\\w64devkit\\bin\\cc.exe    -o CMakeFiles/cmTC_ad16f.dir/CheckIncludeFile.c.obj -c "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-wpckmd/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\w64devkit\\bin\\cc.exe   CMakeFiles/cmTC_ad16f.dir/CheckIncludeFile.c.obj -o cmTC_ad16f.exe -Wl,--out-implib,libcmTC_ad16f.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
         
       exitCode: 0
   -
     kind: "try_compile-v1"
     backtrace:
-      - "C:/Users/user/Downloads/w64devkit/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
+      - "C:/w64devkit/share/cmake-4.5/Modules/CheckIncludeFile.cmake:157 (try_compile)"
       - "build/_deps/glfw-src/src/CMakeLists.txt:275 (check_include_file)"
     checks:
       - "Looking for xinput.h"
     directories:
-      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-sm1eio"
-      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-sm1eio"
+      source: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-8g72da"
+      binary: "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-8g72da"
     cmakeVariables:
-      CMAKE_CXX_STDLIB_MODULES_JSON: "C:/Users/user/Downloads/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/libstdc++.modules.json"
+      CMAKE_CXX_STDLIB_MODULES_JSON: "C:/w64devkit/bin/../lib/gcc/i686-w64-mingw32/16.2.0/libstdc++.modules.json"
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
       CMAKE_EXE_LINKER_FLAGS: ""
@@ -2023,11 +1819,11 @@ events:
       variable: "XINPUT_H_FOUND"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-sm1eio'
+        Change Dir: 'C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-8g72da'
         
-        Run Build Command(s): C:/Users/user/Downloads/w64devkit/bin/ninja.exe -v cmTC_c2186
-        [1/2] C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe    -o CMakeFiles/cmTC_c2186.dir/CheckIncludeFile.c.obj -c "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-sm1eio/CheckIncludeFile.c"
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\user\\Downloads\\w64devkit\\bin\\cc.exe   CMakeFiles/cmTC_c2186.dir/CheckIncludeFile.c.obj -o cmTC_c2186.exe -Wl,--out-implib,libcmTC_c2186.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        Run Build Command(s): C:/w64devkit/bin/ninja.exe -v cmTC_487ef
+        [1/2] C:\\w64devkit\\bin\\cc.exe    -o CMakeFiles/cmTC_487ef.dir/CheckIncludeFile.c.obj -c "C:/Users/user/Desktop/Project/3D Renderer/build/CMakeFiles/CMakeScratch/TryCompile-8g72da/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\w64devkit\\bin\\cc.exe   CMakeFiles/cmTC_487ef.dir/CheckIncludeFile.c.obj -o cmTC_487ef.exe -Wl,--out-implib,libcmTC_487ef.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
         
       exitCode: 0
 ...

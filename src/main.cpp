@@ -1,8 +1,10 @@
-
 #include <glad/gl.h>
 
 #define GLFW_INCLUDE_NONE
 #include <GLFW/glfw3.h>
+#include <glm/gtc/type_ptr.hpp>
+#include <glm/glm.hpp>
+#include <glm/gtc/matrix_transform.hpp>
 
 #include <iostream>
 #include <array>
@@ -122,8 +124,6 @@ int main() {
     glEnableVertexAttribArray(0);
 
     // Read and Create vertex and fragment shader
-    GLuint vertexShader;
-    GLuint fragmentShader;
     GLuint shaderProgram;
 
     std::string vertexShaderSource = read_file("shaders/vertex.glsl");
@@ -137,37 +137,56 @@ int main() {
     glShaderSource(vertex_shader_ID, 1, &vertexShaderSourcePtr, nullptr);
     glShaderSource(fragment_shader_ID, 1, &fragmentShaderSourcePtr, nullptr);
 
-    glShaderSource(vertexShader, 1, &vertexShaderSourcePtr, nullptr);
-    glShaderSource(fragmentShader, 1, &fragmentShaderSourcePtr, nullptr);
-
-    glCompileShader(vertexShader);
-    glCompileShader(fragmentShader);
+    glCompileShader(vertex_shader_ID);
+    glCompileShader(fragment_shader_ID);
 
     testShaderCompilation(vertex_shader_ID);
     testShaderCompilation(fragment_shader_ID);
 
     shaderProgram = glCreateProgram();
 
-    glAttachShader(shaderProgram, vertexShader);
-    glAttachShader(shaderProgram, fragmentShader);
+    glAttachShader(shaderProgram, vertex_shader_ID);
+    glAttachShader(shaderProgram, fragment_shader_ID);
     glLinkProgram(shaderProgram);
 
-    glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(float), (void*)0); // vertex attribute, data type, normalized, space between two vertices in memory, uh figure out the void thing.
-    glEnableVertexAttribArray(0);
+    glDeleteShader(vertex_shader_ID); // delete the unnecessary source file stored in RAM.
+    glDeleteShader(fragment_shader_ID);
 
     // Element 
     
     // Main rendering loop
+    glClearColor(0.2f, 0.2f, 0.2f, 1.0f);
+    GLuint colorLocation = glGetUniformLocation(shaderProgram, "triangle_col");
+    GLuint transformLocation = glGetUniformLocation(shaderProgram, "transform");
+    glm::mat4 transform(1.0f);
+    transform = glm::rotate(transform, glm::radians(45.0f), glm::vec3(0.0f, 0.0f, 1.0f));
+    glm::mat4 identity_transform (1.0f);
+    glUniformMatrix4fv(transformLocation, 1, GL_FALSE, glm::value_ptr(identity_transform));
+
     while (!glfwWindowShouldClose(window)) { // if clicked x close if not keep running main loop
-        glClearColor(0.1f, 0.15f, 0.25f, 1.0f); // clears whole scene to just one color
+        glClear(GL_COLOR_BUFFER_BIT); // wipes previouse frame color buffer
+        glUseProgram(shaderProgram);
+
         if (glfwGetKey(window, GLFW_KEY_ESCAPE) == GLFW_PRESS){
             break;
         }
         if (glfwGetKey(window, GLFW_KEY_UP) == GLFW_PRESS){
-            glClearColor(1.0f, 1.0f, 1.0f, 1.0f);
+            glUniform4f(colorLocation, 1.0f, 0.0f, 0.0f, 1.0f);
+        }
+        else {
+            glUniform4f(colorLocation, 0.0f, 0.0f, 0.0f, 1.0f);
         }
 
-        glClear(GL_COLOR_BUFFER_BIT); // wipes previouse frame color buffer
+        if (glfwGetKey(window, GLFW_KEY_1) == GL_TRUE){
+            glUniformMatrix4fv(transformLocation, 1, GL_FALSE, glm::value_ptr(identity_transform));
+            glUniformMatrix4fv(transformLocation, 1, GL_FALSE, glm::value_ptr(transform));
+        }
+        else{
+            glUniformMatrix4fv(transformLocation, 1, GL_FALSE, glm::value_ptr(identity_transform));
+        }
+        
+        glBindVertexArray(VAO);
+        glDrawArrays(GL_TRIANGLES, 0, 3);
 
         glfwSwapBuffers(window); // swaps hidden to visible buffer
         glfwPollEvents();
