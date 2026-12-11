@@ -26,47 +26,21 @@
 22	708	8186334038432473	CMakeFiles/Renderer.dir/src/main.cpp.obj	c412a769adbb2051
 793	3712	8186274424378222	_deps/glm-build/glm/CMakeFiles/glm.dir/detail/glm.cpp.obj	7198f62c319ff32c
 3713	3825	8186274453580236	_deps/glm-build/glm/libglm.a	891086ea227ca356
-721	953	8186406117430668	Renderer.exe	62a4735c68570ab4
-17	2104	8186408754354726	build.ninja	5bda39653b1a187c
-17	2104	8186408754081803	C:/Users/user/Desktop/Project/3D Renderer/build/cmake_install.cmake	5bda39653b1a187c
-17	2104	8186408754151438	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-build/cmake_install.cmake	5bda39653b1a187c
-17	2104	8186408754222389	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-build/src/cmake_install.cmake	5bda39653b1a187c
-17	2104	8186408754248607	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-build/cmake_install.cmake	5bda39653b1a187c
-17	2104	8186408754276817	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-build/glm/cmake_install.cmake	5bda39653b1a187c
-11	720	8186406110337070	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-23	701	8186408775909879	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-702	924	8186408782682878	Renderer.exe	62a4735c68570ab4
-22	700	8186416800300669	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-701	909	8186416807078968	Renderer.exe	62a4735c68570ab4
-21	719	8186417152318419	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-719	927	8186417159304347	Renderer.exe	62a4735c68570ab4
-10	714	8186417274293480	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-714	936	8186417281337255	Renderer.exe	62a4735c68570ab4
-19	716	8186419343268510	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-717	936	8186419350235356	Renderer.exe	62a4735c68570ab4
-20	685	8186419426396198	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-686	905	8186419433049883	Renderer.exe	62a4735c68570ab4
-19	694	8186419651938117	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-695	903	8186419658689410	Renderer.exe	62a4735c68570ab4
-19	709	8186419734750566	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-710	939	8186419741673000	Renderer.exe	62a4735c68570ab4
-20	678	8186419962784767	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-678	885	8186419969367913	Renderer.exe	62a4735c68570ab4
-20	718	8186422553730242	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-718	931	8186422560712106	Renderer.exe	62a4735c68570ab4
-19	708	8186423291320686	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-709	915	8186423298218487	Renderer.exe	62a4735c68570ab4
-21	709	8186424689033693	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-710	930	8186424695914966	Renderer.exe	62a4735c68570ab4
-19	684	8186424773999854	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-685	892	8186424780654514	Renderer.exe	62a4735c68570ab4
-22	731	8186426156231390	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-732	967	8186426163322972	Renderer.exe	62a4735c68570ab4
-20	757	8186463632807233	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-758	979	8186463640180863	Renderer.exe	62a4735c68570ab4
-18	702	8186464787647527	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-702	911	8186464794499498	Renderer.exe	62a4735c68570ab4
-20	701	8186465418852668	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-702	918	8186465425682078	Renderer.exe	62a4735c68570ab4
-20	751	8186466958058298	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
-751	958	8186466965363469	Renderer.exe	62a4735c68570ab4
+731	950	8187175446009802	Renderer.exe	62a4735c68570ab4
+17	2104	8187175835669745	build.ninja	5bda39653b1a187c
+17	2104	8187175835396134	C:/Users/user/Desktop/Project/3D Renderer/build/cmake_install.cmake	5bda39653b1a187c
+17	2104	8187175835467512	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-build/cmake_install.cmake	5bda39653b1a187c
+17	2104	8187175835540351	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-build/src/cmake_install.cmake	5bda39653b1a187c
+17	2104	8187175835561632	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-build/cmake_install.cmake	5bda39653b1a187c
+17	2104	8187175835587556	C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-build/glm/cmake_install.cmake	5bda39653b1a187c
+20	730	8187175438912096	CMakeFiles/Renderer.dir/src/main_test.cpp.obj	ecbfa70d84f3586
+25	774	8187175863266431	CMakeFiles/Renderer.dir/src/main.cpp.obj	c412a769adbb2051
+774	1006	8187175870752200	Renderer.exe	e9a0f359884630aa
+21	753	8187180176211116	CMakeFiles/Renderer.dir/src/main.cpp.obj	c412a769adbb2051
+754	967	8187180183528265	Renderer.exe	e9a0f359884630aa
+20	751	8187180393612461	CMakeFiles/Renderer.dir/src/main.cpp.obj	c412a769adbb2051
+752	964	8187180400935489	Renderer.exe	e9a0f359884630aa
+20	753	8187180649615722	CMakeFiles/Renderer.dir/src/main.cpp.obj	c412a769adbb2051
+754	965	8187180656966685	Renderer.exe	e9a0f359884630aa
+20	739	8187182709814035	CMakeFiles/Renderer.dir/src/main.cpp.obj	c412a769adbb2051
+739	963	8187182716997025	Renderer.exe	e9a0f359884630aa

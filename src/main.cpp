@@ -12,16 +12,17 @@
 #include <sstream>
 #include <string>
 
-void framebuffer_size_callback(GLFWwindow* window, int width, int height) {
+void framebuffer_size_callback(GLFWwindow*, int width, int height){
     glViewport(0, 0, width, height);
 }
 
-std::string read_file(std::string file_path){
+std::string readFile(std::string file_path){
     std::stringstream stream;
     std::ifstream file(file_path);
 
-    if (!file.is_open()) {
-        std::cout << "Failed to open vertex shader\n";
+    if (!file.is_open()){
+        std::cout << "File failed to be open or read." << std::endl;
+        return "";
     }
 
     stream << file.rdbuf();
@@ -29,170 +30,250 @@ std::string read_file(std::string file_path){
     return stream.str();
 }
 
-void testShaderCompilation(GLuint shader_ID){
-    GLint success;
-    glGetShaderiv(shader_ID, GL_COMPILE_STATUS, &success);
+bool checkShaderCompiled(GLuint ID){
+    GLint success = 0;
+    glGetShaderiv(ID, GL_COMPILE_STATUS, &success);
 
-    if (success == GL_TRUE){
-        std::cout << "Compiled successfully." << std::endl;
+    if (success == GL_FALSE){
+        std::cout << "Shader failed to compile." << std::endl;
+        return false;
     }
-    else{
-        std::cout << "Failed to Compile " << shader_ID; 
-    }
+    return true;
 }
 
-int main() {
-    // Initialise GLFW
-    if (!glfwInit()) {
-        std::cout << "Failed to initialise GLFW\n";
-        return -1;
+GLFWwindow* initWindow(){
+    if (!glfwInit()){
+        std::cout << "Failed to initialise glfw." << std::endl;
+        return nullptr;
     }
 
-    // Request OpenGL 3.3 Core
-    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3); // Use OpenGL version 3.x
-    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3); // specify x is 3 so 3.3
-    glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE); // Load core profile basically remove all old stuff
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3);
+    glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
 
-    // Create window
-    GLFWwindow* window = glfwCreateWindow(
-        1280, 720, "My Renderer", nullptr, nullptr
-    ); // width, height, title text, windowed mode instead of window full, dont share resources with other windows.
+    GLFWwindow* window = glfwCreateWindow(1280, 720, "My Renderer", nullptr, nullptr);
 
-    if (!window) {
-        std::cout << "Failed to create window\n";
-        glfwTerminate(); // frees system resources 
-        return -1;
-    } // if window isnt created it just shuts down.
+    if (!window){
+        std::cout << "Failed to create window." << std::endl;
+        return nullptr;
+    }
 
-    // Activate OpenGL context
-    glfwMakeContextCurrent(window); // 
+    glfwMakeContextCurrent(window); 
 
-    // Load OpenGL functions
-    if (!gladLoadGL((GLADloadfunc)glfwGetProcAddress)) {
-        std::cout << "Failed to initialise GLAD\n";
+    if (!gladLoadGL((GLADloadfunc)glfwGetProcAddress)){
+        std::cout << "Failed to load OpenGl functions. " << std::endl;
         glfwDestroyWindow(window);
         glfwTerminate();
-        return -1;
+        return nullptr;
     }
-
-    // Set viewport
-    glfwSetFramebufferSizeCallback(window, framebuffer_size_callback); // resize automatically
+    glEnable(GL_DEPTH_TEST);
 
     int width, height;
     glfwGetFramebufferSize(window, &width, &height);
     glViewport(0, 0, width, height);
+    glfwSetFramebufferSizeCallback(window, framebuffer_size_callback);
 
-    // Enable VSync
     glfwSwapInterval(1);
 
-    std::cout << "OpenGL version: "
-              << glGetString(GL_VERSION) << '\n'; // just shows gl version
 
-    // TRIANGLE SETUP              
-    std::array<float, 9> vertices = {
-        -0.5f, -0.5f, 0.0f,
-        0.5f, -0.5f, 0.0f,
-        0.0f,  0.5f, 0.0f
-    };
+    return window;
+}
 
-    // VBO actually stores the vertex data itself.
-    unsigned int VBO;
-    glGenBuffers(1, &VBO); // make 1 buffer and VBO will store the address of this VBO
-    glBindBuffer(GL_ARRAY_BUFFER, VBO); // make gl use this specific buffer
+GLuint createVBO(std::array<float, 144> &vertices){
+    GLuint VBO;
+    glGenBuffers(1, &VBO);
+    glBindBuffer(GL_ARRAY_BUFFER, VBO);
     glBufferData(
         GL_ARRAY_BUFFER,
         sizeof(vertices),
-        &vertices,
+        vertices.data(),
         GL_STATIC_DRAW
     );
+    return VBO;
+}
 
-    // VAO how to actually interpret the data
-
-    unsigned int VAO;
-    glGenVertexArrays(1, &VAO); // create the info with VAO var as the reference to it.
-    glBindVertexArray(VAO); // specify this is the VAO we r using rn.
-
-    glVertexAttribPointer(
-        0,
-        3,
-        GL_FLOAT,
-        GL_FALSE,
-        3 * sizeof(float),
-        (void*)0
-    ); // specifies attribute location, the number of vals per vertex, data type, should it be normalised, distance in bytes, offset from beginning of buffer
+GLuint createVAO(){
+    GLuint VAO;
+    glGenVertexArrays(1, &VAO);
+    glBindVertexArray(VAO);
+    glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 6 * sizeof(float), (void*)0);
+    glVertexAttribPointer(1, 3, GL_FLOAT, GL_FALSE, 6 * sizeof(float), (void*)(3 * sizeof(float)));
 
     glEnableVertexAttribArray(0);
+    glEnableVertexAttribArray(1);
+    return VAO;
+}
 
-    // Read and Create vertex and fragment shader
+GLuint createShaders(){
+    GLuint vertexShaderID = glCreateShader(GL_VERTEX_SHADER);
+    GLuint fragmentShaderID = glCreateShader(GL_FRAGMENT_SHADER);
     GLuint shaderProgram;
 
-    std::string vertexShaderSource = read_file("shaders/vertex.glsl");
-    std::string fragmentShaderSource = read_file("shaders/fragment.glsl");
-    const char* vertexShaderSourcePtr = vertexShaderSource.c_str();
-    const char* fragmentShaderSourcePtr = fragmentShaderSource.c_str();
+    std::string vertexShaderSource = readFile("shaders/vertex.glsl");
+    std::string fragmentShaderSource = readFile("shaders/fragment.glsl");
+    const char* vertexShaderPtr = vertexShaderSource.c_str();
+    const char* fragmentShaderPtr = fragmentShaderSource.c_str();
 
-    GLuint vertex_shader_ID = glCreateShader(GL_VERTEX_SHADER);
-    GLuint fragment_shader_ID = glCreateShader(GL_FRAGMENT_SHADER);
+    glShaderSource(vertexShaderID, 1, &vertexShaderPtr, nullptr);
+    glShaderSource(fragmentShaderID, 1, &fragmentShaderPtr, nullptr);
 
-    glShaderSource(vertex_shader_ID, 1, &vertexShaderSourcePtr, nullptr);
-    glShaderSource(fragment_shader_ID, 1, &fragmentShaderSourcePtr, nullptr);
+    glCompileShader(vertexShaderID);
+    glCompileShader(fragmentShaderID);
 
-    glCompileShader(vertex_shader_ID);
-    glCompileShader(fragment_shader_ID);
-
-    testShaderCompilation(vertex_shader_ID);
-    testShaderCompilation(fragment_shader_ID);
+    checkShaderCompiled(vertexShaderID);
+    checkShaderCompiled(fragmentShaderID);
 
     shaderProgram = glCreateProgram();
 
-    glAttachShader(shaderProgram, vertex_shader_ID);
-    glAttachShader(shaderProgram, fragment_shader_ID);
+    glAttachShader(shaderProgram, vertexShaderID);
+    glAttachShader(shaderProgram, fragmentShaderID);
     glLinkProgram(shaderProgram);
 
-    glDeleteShader(vertex_shader_ID); // delete the unnecessary source file stored in RAM.
-    glDeleteShader(fragment_shader_ID);
+    glDeleteShader(vertexShaderID);
+    glDeleteShader(fragmentShaderID);
 
-    // Element 
+    return shaderProgram;
+
+}
+
+GLuint createEBO(){
+    std::array<unsigned int, 36> indices = {
+        0, 1, 2,  2, 3, 0,       // Front
+        4, 7, 6,  6, 5, 4,       // Back
+        8, 9, 10, 10, 11, 8,     // Right
+        12, 13, 14, 14, 15, 12,   // Left
+        16, 17, 18, 18, 19, 16,   // Top
+        20, 21, 22, 22, 23, 20    // Bottom
+    };
+
+    GLuint EBO;
+    glGenBuffers(1, &EBO);
+    glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, EBO);
+    glBufferData(GL_ELEMENT_ARRAY_BUFFER, sizeof(indices), indices.data(), GL_STATIC_DRAW);
+
+    return EBO;
+}
+
+int main() {
+    GLFWwindow* window = initWindow();
+
+    if (!window){
+        return -1;
+    }
+
+    std::array<float, 144> vertices = {
+        // Front face - Red
+        -0.5f, -0.5f,  0.5f, 0.1f, 0.0f, 0.0f,
+        0.5f, -0.5f,  0.5f, 0.1f, 0.0f, 0.0f,
+        0.5f,  0.5f,  0.5f, 0.5f, 1.0f, 0.0f,
+        -0.5f,  0.5f,  0.5f, 0.0f, 0.27f, 1.0f,
+
+        // Back face - Green
+        -0.5f, -0.5f, -0.5f, 0.0f, 1.0f, 0.0f,
+        0.5f, -0.5f, -0.5f, 0.0f, 1.0f, 0.0f,
+        0.5f,  0.5f, -0.5f, 0.0f, 1.0f, 0.0f,
+        -0.5f,  0.5f, -0.5f, 0.0f, 1.0f, 0.0f,
+
+        // Right face - Blue
+        0.5f, -0.5f,  0.5f, 0.0f, 0.0f, 1.0f,
+        0.5f, -0.5f, -0.5f, 0.0f, 0.0f, 1.0f,
+        0.5f,  0.5f, -0.5f, 0.0f, 0.0f, 1.0f,
+        0.5f,  0.5f,  0.5f, 0.0f, 0.0f, 1.0f,
+
+        // Left face - Yellow
+        -0.5f, -0.5f, -0.5f, 1.0f, 1.0f, 0.0f,
+        -0.5f, -0.5f,  0.5f, 1.0f, 1.0f, 0.0f,
+        -0.5f,  0.5f,  0.5f, 1.0f, 1.0f, 0.0f,
+        -0.5f,  0.5f, -0.5f, 1.0f, 1.0f, 0.0f,
+
+        // Top face - Magenta
+        -0.5f,  0.5f,  0.5f, 1.0f, 0.0f, 1.0f,
+        0.5f,  0.5f,  0.5f, 1.0f, 0.0f, 1.0f,
+        0.5f,  0.5f, -0.5f, 1.0f, 0.0f, 1.0f,
+        -0.5f,  0.5f, -0.5f, 1.0f, 0.0f, 1.0f,
+
+        // Bottom face - Cyan
+        -0.5f, -0.5f, -0.5f, 0.0f, 1.0f, 1.0f,
+        0.5f, -0.5f, -0.5f, 0.0f, 1.0f, 1.0f,
+        0.5f, -0.5f,  0.5f, 0.0f, 1.0f, 1.0f,
+        -0.5f, -0.5f,  0.5f, 0.0f, 1.0f, 1.0f
+    };
+
+    GLuint VBOid = createVBO(vertices);
+    GLuint VAOid = createVAO();
+    GLuint EBOid = createEBO();
+    GLuint shaderProgram = createShaders();
+    glUseProgram(shaderProgram);
+
+    GLuint projectionLocation = glGetUniformLocation(shaderProgram, "projection");
+    GLuint viewLocation = glGetUniformLocation(shaderProgram, "view");
+    GLuint modelLocation = glGetUniformLocation(shaderProgram, "model");
+
+    glm::mat4 translated_transform(1.0f);
+    glm::mat4 identity_matrix(1.0f);
     
-    // Main rendering loop
-    glClearColor(0.2f, 0.2f, 0.2f, 1.0f);
-    GLuint colorLocation = glGetUniformLocation(shaderProgram, "triangle_col");
-    GLuint transformLocation = glGetUniformLocation(shaderProgram, "transform");
-    glm::mat4 transform(1.0f);
-    transform = glm::rotate(transform, glm::radians(45.0f), glm::vec3(0.0f, 0.0f, 1.0f));
-    glm::mat4 identity_transform (1.0f);
-    glUniformMatrix4fv(transformLocation, 1, GL_FALSE, glm::value_ptr(identity_transform));
+    glm::mat4 view = glm::lookAt(
+        glm::vec3(0, 0, 3), // camera pos
+        glm::vec3(0, 0, 0), // Where to look at
+        glm::vec3(0, 1, 0) // which dir is up
+    );
+    glm::mat4 projection = glm::perspective(glm::radians(45.0f), 1280.0f / 720.0f, 0.1f, 100.0f); // FOV, aspect ratio, 
+    glUniformMatrix4fv(projectionLocation, 1, GL_FALSE, glm::value_ptr(projection));
+    glUniformMatrix4fv(viewLocation, 1, GL_FALSE, glm::value_ptr(view));
+    glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated_transform));
 
-    while (!glfwWindowShouldClose(window)) { // if clicked x close if not keep running main loop
-        glClear(GL_COLOR_BUFFER_BIT); // wipes previouse frame color buffer
+    float lastFrame = glfwGetTime();
+    float angle = 0;
+    float angle1 = 0;
+
+    while (!glfwWindowShouldClose(window)){
+        float currentFrame = glfwGetTime();
+        float dt = currentFrame - lastFrame;
+        lastFrame = currentFrame;
+
+        glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+
+        if (glfwGetKey(window, GLFW_KEY_LEFT)){
+            angle += (10 + glfwGetKey(window, GLFW_KEY_LEFT_SHIFT) * 20) * dt;
+        }
+        if (glfwGetKey(window, GLFW_KEY_RIGHT)){
+            angle -= (10 + glfwGetKey(window, GLFW_KEY_LEFT_SHIFT) * 20) * dt;
+        }
+
+        if (glfwGetKey(window, GLFW_KEY_UP)){
+            angle1 += (10 + glfwGetKey(window, GLFW_KEY_LEFT_SHIFT) * 20) * dt;
+        }
+        if (glfwGetKey(window, GLFW_KEY_DOWN)){
+            angle1 -= (10 + glfwGetKey(window, GLFW_KEY_LEFT_SHIFT) * 20) * dt;
+        }
+
+        translated_transform = glm::rotate(
+            identity_matrix,
+            glm::radians(angle1),
+            glm::vec3(1, 0, 0)
+        );
+
+        translated_transform = glm::rotate(
+            translated_transform,
+            glm::radians(angle),
+            glm::vec3(0, 1, 0)
+        );
+
+        translated_transform = glm::rotate(
+            translated_transform,
+            glm::radians(0.0f),
+            glm::vec3(0, 0, 1)
+        );
+
+        glBindVertexArray(VAOid);
         glUseProgram(shaderProgram);
+        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated_transform));
+        glDrawElements(GL_TRIANGLES, 36, GL_UNSIGNED_INT, 0);
 
-        if (glfwGetKey(window, GLFW_KEY_ESCAPE) == GLFW_PRESS){
-            break;
-        }
-        if (glfwGetKey(window, GLFW_KEY_UP) == GLFW_PRESS){
-            glUniform4f(colorLocation, 1.0f, 0.0f, 0.0f, 1.0f);
-        }
-        else {
-            glUniform4f(colorLocation, 0.0f, 0.0f, 0.0f, 1.0f);
-        }
-
-        if (glfwGetKey(window, GLFW_KEY_1) == GL_TRUE){
-            glUniformMatrix4fv(transformLocation, 1, GL_FALSE, glm::value_ptr(identity_transform));
-            glUniformMatrix4fv(transformLocation, 1, GL_FALSE, glm::value_ptr(transform));
-        }
-        else{
-            glUniformMatrix4fv(transformLocation, 1, GL_FALSE, glm::value_ptr(identity_transform));
-        }
-        
-        glBindVertexArray(VAO);
-        glDrawArrays(GL_TRIANGLES, 0, 3);
-
-        glfwSwapBuffers(window); // swaps hidden to visible buffer
+        glfwSwapBuffers(window);
         glfwPollEvents();
     }
 
-    // Cleanup
     glfwDestroyWindow(window);
     glfwTerminate();
 

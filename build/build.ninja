@@ -76,8 +76,8 @@ build libglad.a: C_STATIC_LIBRARY_LINKER__glad_ CMakeFiles/glad.dir/external/gla
 
 build cmake_object_order_depends_target_Renderer: phony || cmake_object_order_depends_target_glad cmake_object_order_depends_target_glfw cmake_object_order_depends_target_glm
 
-build CMakeFiles/Renderer.dir/src/main_test.cpp.obj: CXX_COMPILER__Renderer_unscanned_ C$:/Users/user/Desktop/Project/3D$ Renderer/src/main_test.cpp || cmake_object_order_depends_target_Renderer
-  DEP_FILE = CMakeFiles\Renderer.dir\src\main_test.cpp.obj.d
+build CMakeFiles/Renderer.dir/src/main.cpp.obj: CXX_COMPILER__Renderer_unscanned_ C$:/Users/user/Desktop/Project/3D$ Renderer/src/main.cpp || cmake_object_order_depends_target_Renderer
+  DEP_FILE = CMakeFiles\Renderer.dir\src\main.cpp.obj.d
   FLAGS = -std=gnu++17
   INCLUDES = -I"C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-src/include" -I"C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-src" -I"C:/Users/user/Desktop/Project/3D Renderer/external/glad/include"
   OBJECT_DIR = CMakeFiles\Renderer.dir
@@ -92,7 +92,7 @@ build CMakeFiles/Renderer.dir/src/main_test.cpp.obj: CXX_COMPILER__Renderer_unsc
 #############################################
 # Link the executable Renderer.exe
 
-build Renderer.exe: CXX_EXECUTABLE_LINKER__Renderer_ CMakeFiles/Renderer.dir/src/main_test.cpp.obj | _deps/glfw-build/src/libglfw3.a _deps/glm-build/glm/libglm.a libglad.a || _deps/glfw-build/src/libglfw3.a _deps/glm-build/glm/libglm.a libglad.a
+build Renderer.exe: CXX_EXECUTABLE_LINKER__Renderer_ CMakeFiles/Renderer.dir/src/main.cpp.obj | _deps/glfw-build/src/libglfw3.a _deps/glm-build/glm/libglm.a libglad.a || _deps/glfw-build/src/libglfw3.a _deps/glm-build/glm/libglm.a libglad.a
   LINK_LIBRARIES = _deps/glfw-build/src/libglfw3.a  _deps/glm-build/glm/libglm.a  libglad.a  -lopengl32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\Renderer.dir
   POST_BUILD = cd .
