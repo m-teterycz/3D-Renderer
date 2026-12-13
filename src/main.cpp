@@ -7,13 +7,51 @@
 #include <glm/gtc/matrix_transform.hpp>
 
 #include <iostream>
-#include <array>
 #include <fstream>
 #include <sstream>
 #include <string>
+#include <vector>
+#include <cmath>
+
+struct MouseState {
+    double lastX = 0.0;
+    double lastY = 0.0;
+
+    float xOffset = 0.0f;
+    float yOffset = 0.0f;
+
+    bool firstMouse = true;
+};
 
 void framebuffer_size_callback(GLFWwindow*, int width, int height){
     glViewport(0, 0, width, height);
+}
+
+void mouse_callback(GLFWwindow* window, double xpos, double ypos){
+    MouseState* mouse = static_cast<MouseState*>(glfwGetWindowUserPointer(window));
+
+    if (mouse->firstMouse){
+        mouse->firstMouse = false;
+        mouse->lastX = xpos;
+        mouse->lastY = ypos;
+        return;
+    }
+    mouse->xOffset += static_cast<float>(xpos - mouse->lastX);
+    mouse->yOffset += static_cast<float>(mouse->lastY - ypos);
+    mouse->lastX = xpos;
+    mouse->lastY = ypos;
+}
+
+void updateCameraDirection(float yaw, float pitch, glm::vec3 &cameraFront){
+    cameraFront.x = std::cos(glm::radians(yaw))
+                * std::cos(glm::radians(pitch));
+
+    cameraFront.y = std::sin(glm::radians(pitch));
+
+    cameraFront.z = std::sin(glm::radians(yaw))
+                * std::cos(glm::radians(pitch));
+
+    cameraFront = glm::normalize(cameraFront);
 }
 
 std::string readFile(std::string file_path){
@@ -41,7 +79,47 @@ bool checkShaderCompiled(GLuint ID){
     return true;
 }
 
-GLFWwindow* initWindow(){
+void drawCubes(std::vector<glm::vec3> &centres, GLint &modelLocation, int indices_size){
+    for (const glm::vec3 centre : centres){
+        glm::mat4 Model(1.0f);
+        Model = glm::translate(Model, centre);
+        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(Model));
+        glDrawElements(GL_TRIANGLES, static_cast<GLsizei>(indices_size), GL_UNSIGNED_INT, nullptr);
+    }
+}
+
+void handleInputs(GLFWwindow *window, float dt, glm::vec3 &cameraFront, glm::vec3 &cameraUp, glm::vec3 &cameraPos){
+    glm::vec3 cameraRight = glm::normalize(glm::cross(cameraFront, cameraUp));
+    float camera_speed = 2.5f * dt;
+    glm::vec3 movement(0.0f, 0.0f, 0.0f);
+    if (glfwGetKey(window, GLFW_KEY_ESCAPE)){
+        glfwDestroyWindow(window);
+        glfwTerminate();
+    }
+    if (glfwGetKey(window, GLFW_KEY_W)){
+        movement += cameraFront;
+    }
+    if (glfwGetKey(window, GLFW_KEY_S)){
+        movement -= cameraFront;
+    }
+    if (glfwGetKey(window, GLFW_KEY_D)){
+        movement += cameraRight;
+    }
+    if (glfwGetKey(window, GLFW_KEY_A)){
+        movement -= cameraRight;
+    }
+    if (glfwGetKey(window, GLFW_KEY_SPACE)){
+        movement += cameraUp;
+    }
+    if (glfwGetKey(window, GLFW_KEY_LEFT_CONTROL)){
+        movement -= cameraUp;
+    }
+    if (glm::length(movement) > 0.0f){
+        cameraPos += glm::normalize(movement) * camera_speed;
+    }
+}
+
+GLFWwindow* initWindow(int &width, int &height){
     if (!glfwInit()){
         std::cout << "Failed to initialise glfw." << std::endl;
         return nullptr;
@@ -68,7 +146,6 @@ GLFWwindow* initWindow(){
     }
     glEnable(GL_DEPTH_TEST);
 
-    int width, height;
     glfwGetFramebufferSize(window, &width, &height);
     glViewport(0, 0, width, height);
     glfwSetFramebufferSizeCallback(window, framebuffer_size_callback);
@@ -79,13 +156,13 @@ GLFWwindow* initWindow(){
     return window;
 }
 
-GLuint createVBO(std::array<float, 144> &vertices){
+GLuint createVBO(const std::vector<float> &vertices){
     GLuint VBO;
     glGenBuffers(1, &VBO);
     glBindBuffer(GL_ARRAY_BUFFER, VBO);
     glBufferData(
         GL_ARRAY_BUFFER,
-        sizeof(vertices),
+        vertices.size() * sizeof(float),
         vertices.data(),
         GL_STATIC_DRAW
     );
@@ -136,139 +213,132 @@ GLuint createShaders(){
 
 }
 
-GLuint createEBO(){
-    std::array<unsigned int, 36> indices = {
-        0, 1, 2,  2, 3, 0,       // Front
-        4, 7, 6,  6, 5, 4,       // Back
-        8, 9, 10, 10, 11, 8,     // Right
-        12, 13, 14, 14, 15, 12,   // Left
-        16, 17, 18, 18, 19, 16,   // Top
-        20, 21, 22, 22, 23, 20    // Bottom
-    };
-
+GLuint createEBO(std::vector<unsigned int> &indices){
     GLuint EBO;
     glGenBuffers(1, &EBO);
     glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, EBO);
-    glBufferData(GL_ELEMENT_ARRAY_BUFFER, sizeof(indices), indices.data(), GL_STATIC_DRAW);
+    glBufferData(GL_ELEMENT_ARRAY_BUFFER, indices.size() * sizeof(unsigned int), indices.data(), GL_STATIC_DRAW);
 
     return EBO;
 }
 
 int main() {
-    GLFWwindow* window = initWindow();
+    int width = 1280;
+    int height = 720;
+    GLFWwindow* window = initWindow(width, height);
 
     if (!window){
         return -1;
     }
 
-    std::array<float, 144> vertices = {
-        // Front face - Red
-        -0.5f, -0.5f,  0.5f, 0.1f, 0.0f, 0.0f,
-        0.5f, -0.5f,  0.5f, 0.1f, 0.0f, 0.0f,
-        0.5f,  0.5f,  0.5f, 0.5f, 1.0f, 0.0f,
-        -0.5f,  0.5f,  0.5f, 0.0f, 0.27f, 1.0f,
+    MouseState mouse;
+    glfwSetWindowUserPointer(window, &mouse);
+    glfwSetCursorPosCallback(window, mouse_callback);
+    glfwSetInputMode(window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 
-        // Back face - Green
-        -0.5f, -0.5f, -0.5f, 0.0f, 1.0f, 0.0f,
-        0.5f, -0.5f, -0.5f, 0.0f, 1.0f, 0.0f,
-        0.5f,  0.5f, -0.5f, 0.0f, 1.0f, 0.0f,
-        -0.5f,  0.5f, -0.5f, 0.0f, 1.0f, 0.0f,
+    std::vector<float> vertices = {
+        -0.5f, -0.5f, -0.5f,    1.0f, 0.0f, 0.0f,
+        0.5f, -0.5f, -0.5f,    0.0f, 1.0f, 0.0f,
+        0.5f,  0.5f, -0.5f,    0.0f, 0.0f, 1.0f,
+        -0.5f,  0.5f, -0.5f,    1.0f, 1.0f, 0.0f,
 
-        // Right face - Blue
-        0.5f, -0.5f,  0.5f, 0.0f, 0.0f, 1.0f,
-        0.5f, -0.5f, -0.5f, 0.0f, 0.0f, 1.0f,
-        0.5f,  0.5f, -0.5f, 0.0f, 0.0f, 1.0f,
-        0.5f,  0.5f,  0.5f, 0.0f, 0.0f, 1.0f,
+        -0.5f, -0.5f,  0.5f,    1.0f, 0.0f, 1.0f,
+        0.5f, -0.5f,  0.5f,    0.0f, 1.0f, 1.0f,
+        0.5f,  0.5f,  0.5f,    1.0f, 1.0f, 1.0f,
+        -0.5f,  0.5f,  0.5f,    1.0f, 0.5f, 0.0f
+    };
+    std::vector<unsigned int> indices = { // For one cube
+        4, 5, 6,
+        4, 6, 7,
+        1, 0, 3,
+        1, 3, 2,
+        5, 1, 2,
+        5, 2, 6,
+        0, 4, 7,
+        0, 7, 3,
+        7, 6, 2,
+        7, 2, 3,
+        0, 1, 5,
+        0, 5, 4
+    };
 
-        // Left face - Yellow
-        -0.5f, -0.5f, -0.5f, 1.0f, 1.0f, 0.0f,
-        -0.5f, -0.5f,  0.5f, 1.0f, 1.0f, 0.0f,
-        -0.5f,  0.5f,  0.5f, 1.0f, 1.0f, 0.0f,
-        -0.5f,  0.5f, -0.5f, 1.0f, 1.0f, 0.0f,
-
-        // Top face - Magenta
-        -0.5f,  0.5f,  0.5f, 1.0f, 0.0f, 1.0f,
-        0.5f,  0.5f,  0.5f, 1.0f, 0.0f, 1.0f,
-        0.5f,  0.5f, -0.5f, 1.0f, 0.0f, 1.0f,
-        -0.5f,  0.5f, -0.5f, 1.0f, 0.0f, 1.0f,
-
-        // Bottom face - Cyan
-        -0.5f, -0.5f, -0.5f, 0.0f, 1.0f, 1.0f,
-        0.5f, -0.5f, -0.5f, 0.0f, 1.0f, 1.0f,
-        0.5f, -0.5f,  0.5f, 0.0f, 1.0f, 1.0f,
-        -0.5f, -0.5f,  0.5f, 0.0f, 1.0f, 1.0f
+    std::vector<glm::vec3> cubeCentres = {
+        {-3.75f,  1.5f, -4.0f},
+        {-1.25f, -1.5f, -4.0f},
+        { 1.25f,  1.5f, -4.0f},
+        { 3.75f, -1.5f, -4.0f},
+        {-3.75f, -1.5f, -7.0f},
+        {-1.25f,  1.5f, -7.0f},
+        { 1.25f, -1.5f, -7.0f},
+        { 3.75f,  1.5f, -7.0f},
+        {-3.75f,  1.5f, -10.0f},
+        {-1.25f, -1.5f, -10.0f},
+        { 1.25f,  1.5f, -10.0f},
+        { 3.75f, -1.5f, -10.0f},
+        {-3.75f, -1.5f, -13.0f},
+        {-1.25f,  1.5f, -13.0f},
+        { 1.25f, -1.5f, -13.0f},
+        { 3.75f,  1.5f, -13.0f},
+        {-3.75f,  1.5f, -16.0f},
+        {-1.25f, -1.5f, -16.0f},
+        { 1.25f,  1.5f, -16.0f},
+        { 3.75f, -1.5f, -16.0f}
     };
 
     GLuint VBOid = createVBO(vertices);
     GLuint VAOid = createVAO();
-    GLuint EBOid = createEBO();
+    GLuint EBOid = createEBO(indices);
     GLuint shaderProgram = createShaders();
     glUseProgram(shaderProgram);
 
-    GLuint projectionLocation = glGetUniformLocation(shaderProgram, "projection");
-    GLuint viewLocation = glGetUniformLocation(shaderProgram, "view");
-    GLuint modelLocation = glGetUniformLocation(shaderProgram, "model");
+    GLint projectionLocation = glGetUniformLocation(shaderProgram, "projection");
+    GLint viewLocation = glGetUniformLocation(shaderProgram, "view");
+    GLint modelLocation = glGetUniformLocation(shaderProgram, "model");
 
-    glm::mat4 translated_transform(1.0f);
-    glm::mat4 identity_matrix(1.0f);
-    
-    glm::mat4 view = glm::lookAt(
-        glm::vec3(0, 0, 3), // camera pos
-        glm::vec3(0, 0, 0), // Where to look at
-        glm::vec3(0, 1, 0) // which dir is up
-    );
-    glm::mat4 projection = glm::perspective(glm::radians(45.0f), 1280.0f / 720.0f, 0.1f, 100.0f); // FOV, aspect ratio, 
-    glUniformMatrix4fv(projectionLocation, 1, GL_FALSE, glm::value_ptr(projection));
-    glUniformMatrix4fv(viewLocation, 1, GL_FALSE, glm::value_ptr(view));
-    glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated_transform));
+    glm::vec3 cameraPos(0, 0, 3);
+    glm::vec3 cameraFront(0, 0, -1);
+    glm::vec3 cameraUp(0, 1, 0);
 
     float lastFrame = glfwGetTime();
-    float angle = 0;
-    float angle1 = 0;
+    float yaw = -90.0f;
+    float pitch = 0.0f;
+    float sensitivity = 0.2f;
 
+    glBindVertexArray(VAOid);
+    glUseProgram(shaderProgram);
     while (!glfwWindowShouldClose(window)){
+        glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+
         float currentFrame = glfwGetTime();
         float dt = currentFrame - lastFrame;
         lastFrame = currentFrame;
 
-        glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+        handleInputs(window, dt, cameraFront, cameraUp, cameraPos);
 
-        if (glfwGetKey(window, GLFW_KEY_LEFT)){
-            angle += (10 + glfwGetKey(window, GLFW_KEY_LEFT_SHIFT) * 20) * dt;
-        }
-        if (glfwGetKey(window, GLFW_KEY_RIGHT)){
-            angle -= (10 + glfwGetKey(window, GLFW_KEY_LEFT_SHIFT) * 20) * dt;
-        }
+        yaw += mouse.xOffset * sensitivity;
+        pitch += mouse.yOffset * sensitivity;
 
-        if (glfwGetKey(window, GLFW_KEY_UP)){
-            angle1 += (10 + glfwGetKey(window, GLFW_KEY_LEFT_SHIFT) * 20) * dt;
-        }
-        if (glfwGetKey(window, GLFW_KEY_DOWN)){
-            angle1 -= (10 + glfwGetKey(window, GLFW_KEY_LEFT_SHIFT) * 20) * dt;
-        }
+        mouse.xOffset = 0.0f;
+        mouse.yOffset = 0.0f;
 
-        translated_transform = glm::rotate(
-            identity_matrix,
-            glm::radians(angle1),
-            glm::vec3(1, 0, 0)
+        pitch = glm::clamp(pitch, -89.0f, 89.0f);
+
+        updateCameraDirection(yaw, pitch, cameraFront);
+
+        glfwGetFramebufferSize(window, &width, &height);
+    
+        glm::mat4 projection = glm::perspective(glm::radians(45.0f), static_cast<float>(width) / static_cast<float>(height), 0.1f, 100.0f); // FOV, aspect ratio, 
+        glUniformMatrix4fv(projectionLocation, 1, GL_FALSE, glm::value_ptr(projection));
+
+        glm::mat4 view = glm::lookAt(
+            cameraPos,
+            cameraPos + cameraFront,
+            cameraUp
         );
 
-        translated_transform = glm::rotate(
-            translated_transform,
-            glm::radians(angle),
-            glm::vec3(0, 1, 0)
-        );
+        glUniformMatrix4fv(viewLocation, 1, GL_FALSE, glm::value_ptr(view));
 
-        translated_transform = glm::rotate(
-            translated_transform,
-            glm::radians(0.0f),
-            glm::vec3(0, 0, 1)
-        );
-
-        glBindVertexArray(VAOid);
-        glUseProgram(shaderProgram);
-        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated_transform));
-        glDrawElements(GL_TRIANGLES, 36, GL_UNSIGNED_INT, 0);
+        drawCubes(cubeCentres, modelLocation, indices.size());
 
         glfwSwapBuffers(window);
         glfwPollEvents();
