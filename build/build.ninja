@@ -84,6 +84,14 @@ build CMakeFiles/Renderer.dir/src/main.cpp.obj: CXX_COMPILER__Renderer_unscanned
   OBJECT_FILE_DIR = CMakeFiles\Renderer.dir\src
   TARGET_SUPPORT_DIR = CMakeFiles\Renderer.dir
 
+build CMakeFiles/Renderer.dir/src/mesh.cpp.obj: CXX_COMPILER__Renderer_unscanned_ C$:/Users/user/Desktop/Project/3D$ Renderer/src/mesh.cpp || cmake_object_order_depends_target_Renderer
+  DEP_FILE = CMakeFiles\Renderer.dir\src\mesh.cpp.obj.d
+  FLAGS = -std=gnu++17
+  INCLUDES = -I"C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glfw-src/include" -I"C:/Users/user/Desktop/Project/3D Renderer/build/_deps/glm-src" -I"C:/Users/user/Desktop/Project/3D Renderer/external/glad/include"
+  OBJECT_DIR = CMakeFiles\Renderer.dir
+  OBJECT_FILE_DIR = CMakeFiles\Renderer.dir\src
+  TARGET_SUPPORT_DIR = CMakeFiles\Renderer.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target Renderer
@@ -92,7 +100,7 @@ build CMakeFiles/Renderer.dir/src/main.cpp.obj: CXX_COMPILER__Renderer_unscanned
 #############################################
 # Link the executable Renderer.exe
 
-build Renderer.exe: CXX_EXECUTABLE_LINKER__Renderer_ CMakeFiles/Renderer.dir/src/main.cpp.obj | _deps/glfw-build/src/libglfw3.a _deps/glm-build/glm/libglm.a libglad.a || _deps/glfw-build/src/libglfw3.a _deps/glm-build/glm/libglm.a libglad.a
+build Renderer.exe: CXX_EXECUTABLE_LINKER__Renderer_ CMakeFiles/Renderer.dir/src/main.cpp.obj CMakeFiles/Renderer.dir/src/mesh.cpp.obj | _deps/glfw-build/src/libglfw3.a _deps/glm-build/glm/libglm.a libglad.a || _deps/glfw-build/src/libglfw3.a _deps/glm-build/glm/libglm.a libglad.a
   LINK_LIBRARIES = _deps/glfw-build/src/libglfw3.a  _deps/glm-build/glm/libglm.a  libglad.a  -lopengl32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\Renderer.dir
   POST_BUILD = cd .

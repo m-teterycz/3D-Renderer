@@ -6,6 +6,8 @@
 #include <glm/glm.hpp>
 #include <glm/gtc/matrix_transform.hpp>
 
+#include "mesh.hpp"
+
 #include <iostream>
 #include <fstream>
 #include <sstream>
@@ -79,15 +81,6 @@ bool checkShaderCompiled(GLuint ID){
     return true;
 }
 
-void drawCubes(std::vector<glm::vec3> &centres, GLint &modelLocation, int indices_size){
-    for (const glm::vec3 centre : centres){
-        glm::mat4 Model(1.0f);
-        Model = glm::translate(Model, centre);
-        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(Model));
-        glDrawElements(GL_TRIANGLES, static_cast<GLsizei>(indices_size), GL_UNSIGNED_INT, nullptr);
-    }
-}
-
 void handleInputs(GLFWwindow *window, float dt, glm::vec3 &cameraFront, glm::vec3 &cameraUp, glm::vec3 &cameraPos){
     glm::vec3 cameraRight = glm::normalize(glm::cross(cameraFront, cameraUp));
     float camera_speed = 2.5f * dt;
@@ -152,33 +145,7 @@ GLFWwindow* initWindow(int &width, int &height){
 
     glfwSwapInterval(1);
 
-
     return window;
-}
-
-GLuint createVBO(const std::vector<float> &vertices){
-    GLuint VBO;
-    glGenBuffers(1, &VBO);
-    glBindBuffer(GL_ARRAY_BUFFER, VBO);
-    glBufferData(
-        GL_ARRAY_BUFFER,
-        vertices.size() * sizeof(float),
-        vertices.data(),
-        GL_STATIC_DRAW
-    );
-    return VBO;
-}
-
-GLuint createVAO(){
-    GLuint VAO;
-    glGenVertexArrays(1, &VAO);
-    glBindVertexArray(VAO);
-    glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 6 * sizeof(float), (void*)0);
-    glVertexAttribPointer(1, 3, GL_FLOAT, GL_FALSE, 6 * sizeof(float), (void*)(3 * sizeof(float)));
-
-    glEnableVertexAttribArray(0);
-    glEnableVertexAttribArray(1);
-    return VAO;
 }
 
 GLuint createShaders(){
@@ -211,15 +178,6 @@ GLuint createShaders(){
 
     return shaderProgram;
 
-}
-
-GLuint createEBO(std::vector<unsigned int> &indices){
-    GLuint EBO;
-    glGenBuffers(1, &EBO);
-    glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, EBO);
-    glBufferData(GL_ELEMENT_ARRAY_BUFFER, indices.size() * sizeof(unsigned int), indices.data(), GL_STATIC_DRAW);
-
-    return EBO;
 }
 
 int main() {
@@ -285,9 +243,7 @@ int main() {
         { 3.75f, -1.5f, -16.0f}
     };
 
-    GLuint VBOid = createVBO(vertices);
-    GLuint VAOid = createVAO();
-    GLuint EBOid = createEBO(indices);
+    Mesh mesh(vertices, indices);
     GLuint shaderProgram = createShaders();
     glUseProgram(shaderProgram);
 
@@ -299,12 +255,13 @@ int main() {
     glm::vec3 cameraFront(0, 0, -1);
     glm::vec3 cameraUp(0, 1, 0);
 
+    glm::mat4 identity(1.0f);
+
     float lastFrame = glfwGetTime();
     float yaw = -90.0f;
     float pitch = 0.0f;
     float sensitivity = 0.2f;
 
-    glBindVertexArray(VAOid);
     glUseProgram(shaderProgram);
     while (!glfwWindowShouldClose(window)){
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
@@ -327,7 +284,7 @@ int main() {
 
         glfwGetFramebufferSize(window, &width, &height);
     
-        glm::mat4 projection = glm::perspective(glm::radians(45.0f), static_cast<float>(width) / static_cast<float>(height), 0.1f, 100.0f); // FOV, aspect ratio, 
+        glm::mat4 projection = glm::perspective(glm::radians(65.0f), static_cast<float>(width) / static_cast<float>(height), 0.1f, 100.0f); // FOV, aspect ratio, 
         glUniformMatrix4fv(projectionLocation, 1, GL_FALSE, glm::value_ptr(projection));
 
         glm::mat4 view = glm::lookAt(
@@ -338,7 +295,11 @@ int main() {
 
         glUniformMatrix4fv(viewLocation, 1, GL_FALSE, glm::value_ptr(view));
 
-        drawCubes(cubeCentres, modelLocation, indices.size());
+        for (glm::vec3 centre : cubeCentres){
+            glm::mat4 translated = glm::translate(identity, centre);
+            glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated));
+            mesh.draw();
+        }
 
         glfwSwapBuffers(window);
         glfwPollEvents();

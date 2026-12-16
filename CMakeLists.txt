@@ -40,6 +40,8 @@ find_package(OpenGL REQUIRED)
 
 add_executable(Renderer
     src/main.cpp
+    src/mesh.cpp
+    src/mesh.hpp
 )
 
 target_link_libraries(Renderer PRIVATE
