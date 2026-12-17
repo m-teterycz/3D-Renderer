@@ -7,6 +7,7 @@
 #include <glm/gtc/matrix_transform.hpp>
 
 #include "mesh.hpp"
+#include "Vertex.hpp"
 
 #include <iostream>
 #include <fstream>
@@ -72,10 +73,17 @@ std::string readFile(std::string file_path){
 
 bool checkShaderCompiled(GLuint ID){
     GLint success = 0;
-    glGetShaderiv(ID, GL_COMPILE_STATUS, &success);
 
+    glGetShaderiv(ID, GL_COMPILE_STATUS, &success);
     if (success == GL_FALSE){
+        GLint logLength = 0;
+        glGetShaderiv(ID, GL_INFO_LOG_LENGTH, &logLength);
+
+        std::vector<GLchar> infoLog(logLength);
+        glGetShaderInfoLog(ID, logLength, nullptr, infoLog.data());
+
         std::cout << "Shader failed to compile." << std::endl;
+        std::cout << infoLog.data() << std::endl;
         return false;
     }
     return true;
@@ -194,30 +202,51 @@ int main() {
     glfwSetCursorPosCallback(window, mouse_callback);
     glfwSetInputMode(window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 
-    std::vector<float> vertices = {
-        -0.5f, -0.5f, -0.5f,    1.0f, 0.0f, 0.0f,
-        0.5f, -0.5f, -0.5f,    0.0f, 1.0f, 0.0f,
-        0.5f,  0.5f, -0.5f,    0.0f, 0.0f, 1.0f,
-        -0.5f,  0.5f, -0.5f,    1.0f, 1.0f, 0.0f,
+    std::vector<Vertex> vertices = {
+        // FRONT (+Z) - Red
+        {{-0.5f, -0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
+        {{ 0.5f, -0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
+        {{ 0.5f,  0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
+        {{-0.5f,  0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
 
-        -0.5f, -0.5f,  0.5f,    1.0f, 0.0f, 1.0f,
-        0.5f, -0.5f,  0.5f,    0.0f, 1.0f, 1.0f,
-        0.5f,  0.5f,  0.5f,    1.0f, 1.0f, 1.0f,
-        -0.5f,  0.5f,  0.5f,    1.0f, 0.5f, 0.0f
+        // BACK (-Z) - Green
+        {{ 0.5f, -0.5f, -0.5f}, {0, 1, 0}, { 0,  0, -1}},
+        {{-0.5f, -0.5f, -0.5f}, {0, 1, 0}, { 0,  0, -1}},
+        {{-0.5f,  0.5f, -0.5f}, {0, 1, 0}, { 0,  0, -1}},
+        {{ 0.5f,  0.5f, -0.5f}, {0, 1, 0}, { 0,  0, -1}},
+
+        // RIGHT (+X) - Blue
+        {{ 0.5f, -0.5f,  0.5f}, {0, 0, 1}, { 1,  0,  0}},
+        {{ 0.5f, -0.5f, -0.5f}, {0, 0, 1}, { 1,  0,  0}},
+        {{ 0.5f,  0.5f, -0.5f}, {0, 0, 1}, { 1,  0,  0}},
+        {{ 0.5f,  0.5f,  0.5f}, {0, 0, 1}, { 1,  0,  0}},
+
+        // LEFT (-X) - Yellow
+        {{-0.5f, -0.5f, -0.5f}, {1, 1, 0}, {-1,  0,  0}},
+        {{-0.5f, -0.5f,  0.5f}, {1, 1, 0}, {-1,  0,  0}},
+        {{-0.5f,  0.5f,  0.5f}, {1, 1, 0}, {-1,  0,  0}},
+        {{-0.5f,  0.5f, -0.5f}, {1, 1, 0}, {-1,  0,  0}},
+
+        // TOP (+Y) - Magenta
+        {{-0.5f,  0.5f,  0.5f}, {1, 0, 1}, { 0,  1,  0}},
+        {{ 0.5f,  0.5f,  0.5f}, {1, 0, 1}, { 0,  1,  0}},
+        {{ 0.5f,  0.5f, -0.5f}, {1, 0, 1}, { 0,  1,  0}},
+        {{-0.5f,  0.5f, -0.5f}, {1, 0, 1}, { 0,  1,  0}},
+
+        // BOTTOM (-Y) - Cyan
+        {{-0.5f, -0.5f, -0.5f}, {0, 1, 1}, { 0, -1,  0}},
+        {{ 0.5f, -0.5f, -0.5f}, {0, 1, 1}, { 0, -1,  0}},
+        {{ 0.5f, -0.5f,  0.5f}, {0, 1, 1}, { 0, -1,  0}},
+        {{-0.5f, -0.5f,  0.5f}, {0, 1, 1}, { 0, -1,  0}}
     };
-    std::vector<unsigned int> indices = { // For one cube
-        4, 5, 6,
-        4, 6, 7,
-        1, 0, 3,
-        1, 3, 2,
-        5, 1, 2,
-        5, 2, 6,
-        0, 4, 7,
-        0, 7, 3,
-        7, 6, 2,
-        7, 2, 3,
-        0, 1, 5,
-        0, 5, 4
+
+    std::vector<unsigned int> indices = {
+        0,  1,  2,    2,  3,  0,  // Front
+        4,  5,  6,    6,  7,  4,  // Back
+        8,  9, 10,   10, 11,  8,  // Right
+        12, 13, 14,   14, 15, 12,  // Left
+        16, 17, 18,   18, 19, 16,  // Top
+        20, 21, 22,   22, 23, 20   // Bottom
     };
 
     std::vector<glm::vec3> cubeCentres = {
@@ -250,10 +279,13 @@ int main() {
     GLint projectionLocation = glGetUniformLocation(shaderProgram, "projection");
     GLint viewLocation = glGetUniformLocation(shaderProgram, "view");
     GLint modelLocation = glGetUniformLocation(shaderProgram, "model");
+    GLint lightDirLocation = glGetUniformLocation(shaderProgram, "lightDir");
+    GLint ambientLocation = glGetUniformLocation(shaderProgram, "ambient");
 
     glm::vec3 cameraPos(0, 0, 3);
     glm::vec3 cameraFront(0, 0, -1);
     glm::vec3 cameraUp(0, 1, 0);
+    glm::vec3 lightDir(-0.5f, 1.0f, 1.0f);
 
     glm::mat4 identity(1.0f);
 
@@ -261,9 +293,11 @@ int main() {
     float yaw = -90.0f;
     float pitch = 0.0f;
     float sensitivity = 0.2f;
+    float ambient = 0.2f;
 
     glUseProgram(shaderProgram);
     while (!glfwWindowShouldClose(window)){
+        glUniform1f(ambientLocation, ambient);
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
 
         float currentFrame = glfwGetTime();
@@ -294,6 +328,29 @@ int main() {
         );
 
         glUniformMatrix4fv(viewLocation, 1, GL_FALSE, glm::value_ptr(view));
+
+        float lightSpeed = 2.0f * dt;
+
+        if (glfwGetKey(window, GLFW_KEY_LEFT) == GLFW_PRESS)
+            lightDir.x -= lightSpeed;
+
+        if (glfwGetKey(window, GLFW_KEY_RIGHT) == GLFW_PRESS)
+            lightDir.x += lightSpeed;
+
+        if (glfwGetKey(window, GLFW_KEY_UP) == GLFW_PRESS)
+            lightDir.y += lightSpeed;
+
+        if (glfwGetKey(window, GLFW_KEY_DOWN) == GLFW_PRESS)
+            lightDir.y -= lightSpeed;
+
+        if (glfwGetKey(window, GLFW_KEY_Q) == GLFW_PRESS)
+            lightDir.z += lightSpeed;
+
+        if (glfwGetKey(window, GLFW_KEY_E) == GLFW_PRESS)
+            lightDir.z -= lightSpeed;
+
+        glUniform3fv(lightDirLocation, 1, glm::value_ptr(lightDir));
+
 
         for (glm::vec3 centre : cubeCentres){
             glm::mat4 translated = glm::translate(identity, centre);

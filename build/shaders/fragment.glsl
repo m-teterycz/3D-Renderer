@@ -1,10 +1,22 @@
 #version 330 core
 
 in vec3 vertexColor;
+in vec3 Normal;
 
 out vec4 FragColor;
 
+uniform vec3 lightDir;
+uniform float ambient;
+
 void main()
 {
-    FragColor = vec4(vertexColor, 1.0);
+    // Make normal a unit vector, for now assume -0.5,1,1 for the light dir, automatically set 0.25 of total brightness
+    // Based off dot product of the surface to the light dir get the diffuse value which is also a scalar. clamp min to 0.0
+    // make diffuse have a 75 percent influence of the light and add together with ambient alter the color with the light.
+
+    vec3 normal = normalize(Normal);
+    vec3 normalizedLightDir = normalize(lightDir);
+    float diffuse = max(dot(normal, normalizedLightDir), 0.0);
+    float lighting = ambient + diffuse * 0.75;
+    FragColor = vec4(vertexColor * lighting, 1.0);
 }

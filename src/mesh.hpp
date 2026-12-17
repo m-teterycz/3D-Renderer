@@ -1,6 +1,7 @@
 #pragma once
 #include <glad/gl.h>
 #include <vector>
+#include "Vertex.hpp"
 
 class Mesh{
     private:
@@ -10,11 +11,11 @@ class Mesh{
         GLsizei indexCount;
 
         GLuint createVAO();
-        GLuint createVBO(const std::vector<float> &vertices);
+        GLuint createVBO(const std::vector<Vertex> &vertices);
         GLuint createEBO(const std::vector<unsigned int> &indices);
     public:
         Mesh(
-            const std::vector<float>& vertices,
+            const std::vector<Vertex>& vertices,
             const std::vector<unsigned int>& indices
         );
         ~Mesh();
