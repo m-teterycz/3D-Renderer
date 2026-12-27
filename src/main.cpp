@@ -26,6 +26,11 @@ struct MouseState {
     bool firstMouse = true;
 };
 
+struct centreAndRotationSpeed {
+    glm::vec3 centre = {0.0f, 0.0f, 0.0f};
+    float rotation = 0;
+};
+
 void framebuffer_size_callback(GLFWwindow*, int width, int height){
     glViewport(0, 0, width, height);
 }
@@ -89,13 +94,27 @@ bool checkShaderCompiled(GLuint ID){
     return true;
 }
 
+void checkProgramLinked(GLuint ID){
+    GLint logLength = 0;
+    GLint success = 0;
+
+    glGetProgramiv(ID, GL_LINK_STATUS, &success);
+    if (success == GL_FALSE){
+        glGetProgramiv(ID, GL_INFO_LOG_LENGTH, &logLength);
+        std::vector<GLchar> infoLog(logLength);
+
+        glGetProgramInfoLog(ID, logLength, nullptr, infoLog.data());
+
+        std::cout << "Shader program failed to link. " << infoLog.data();
+    }
+}
+
 void handleInputs(GLFWwindow *window, float dt, glm::vec3 &cameraFront, glm::vec3 &cameraUp, glm::vec3 &cameraPos){
     glm::vec3 cameraRight = glm::normalize(glm::cross(cameraFront, cameraUp));
     float camera_speed = 2.5f * dt;
     glm::vec3 movement(0.0f, 0.0f, 0.0f);
     if (glfwGetKey(window, GLFW_KEY_ESCAPE)){
-        glfwDestroyWindow(window);
-        glfwTerminate();
+        glfwSetWindowShouldClose(window, GLFW_TRUE);
     }
     if (glfwGetKey(window, GLFW_KEY_W)){
         movement += cameraFront;
@@ -181,6 +200,8 @@ GLuint createShaders(){
     glAttachShader(shaderProgram, fragmentShaderID);
     glLinkProgram(shaderProgram);
 
+    checkProgramLinked(shaderProgram);
+
     glDeleteShader(vertexShaderID);
     glDeleteShader(fragmentShaderID);
 
@@ -249,30 +270,32 @@ int main() {
         20, 21, 22,   22, 23, 20   // Bottom
     };
 
-    std::vector<glm::vec3> cubeCentres = {
-        {-3.75f,  1.5f, -4.0f},
-        {-1.25f, -1.5f, -4.0f},
-        { 1.25f,  1.5f, -4.0f},
-        { 3.75f, -1.5f, -4.0f},
-        {-3.75f, -1.5f, -7.0f},
-        {-1.25f,  1.5f, -7.0f},
-        { 1.25f, -1.5f, -7.0f},
-        { 3.75f,  1.5f, -7.0f},
-        {-3.75f,  1.5f, -10.0f},
-        {-1.25f, -1.5f, -10.0f},
-        { 1.25f,  1.5f, -10.0f},
-        { 3.75f, -1.5f, -10.0f},
-        {-3.75f, -1.5f, -13.0f},
-        {-1.25f,  1.5f, -13.0f},
-        { 1.25f, -1.5f, -13.0f},
-        { 3.75f,  1.5f, -13.0f},
-        {-3.75f,  1.5f, -16.0f},
-        {-1.25f, -1.5f, -16.0f},
-        { 1.25f,  1.5f, -16.0f},
-        { 3.75f, -1.5f, -16.0f}
+    std::vector<centreAndRotationSpeed> cubeCentres = {
+        {{-3.75f,  1.5f,  -4.0f},  1.0f},
+        {{-1.25f, -1.5f,  -4.0f}, -0.6f},
+        {{ 1.25f,  1.5f,  -4.0f},  1.8f},
+        {{ 3.75f, -1.5f,  -4.0f}, -1.3f},
+        {{-3.75f, -1.5f,  -7.0f},  0.4f},
+        {{-1.25f,  1.5f,  -7.0f}, -2.0f},
+        {{ 1.25f, -1.5f,  -7.0f},  0.9f},
+        {{ 3.75f,  1.5f,  -7.0f}, -0.3f},
+        {{-3.75f,  1.5f, -10.0f},  2.4f},
+        {{-1.25f, -1.5f, -10.0f}, -1.1f},
+        {{ 1.25f,  1.5f, -10.0f},  0.7f},
+        {{ 3.75f, -1.5f, -10.0f}, -1.7f},
+        {{-3.75f, -1.5f, -13.0f},  1.5f},
+        {{-1.25f,  1.5f, -13.0f}, -0.8f},
+        {{ 1.25f, -1.5f, -13.0f},  2.1f},
+        {{ 3.75f,  1.5f, -13.0f}, -1.4f},
+        {{-3.75f,  1.5f, -16.0f},  0.5f},
+        {{-1.25f, -1.5f, -16.0f}, -2.2f},
+        {{ 1.25f,  1.5f, -16.0f},  1.2f},
+        {{ 3.75f, -1.5f, -16.0f}, -0.9f}
     };
 
-    Mesh mesh(vertices, indices);
+    {
+        Mesh mesh(vertices, indices);
+    
     GLuint shaderProgram = createShaders();
     glUseProgram(shaderProgram);
 
@@ -288,6 +311,7 @@ int main() {
     glm::vec3 lightDir(-0.5f, 1.0f, 1.0f);
 
     glm::mat4 identity(1.0f);
+    glm::mat4 rotation(1.0f);
 
     float lastFrame = glfwGetTime();
     float yaw = -90.0f;
@@ -351,9 +375,8 @@ int main() {
 
         glUniform3fv(lightDirLocation, 1, glm::value_ptr(lightDir));
 
-
-        for (glm::vec3 centre : cubeCentres){
-            glm::mat4 translated = glm::translate(identity, centre);
+        for (const auto& cube : cubeCentres){
+            glm::mat4 translated = glm::translate(identity, cube.centre) * glm::rotate(rotation, currentFrame * cube.rotation, glm::vec3(0.0f, 1.0f, 0.0f));
             glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated));
             mesh.draw();
         }
@@ -361,7 +384,7 @@ int main() {
         glfwSwapBuffers(window);
         glfwPollEvents();
     }
-
+    }
     glfwDestroyWindow(window);
     glfwTerminate();
 
