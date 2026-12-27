@@ -15,6 +15,7 @@
 #include <string>
 #include <vector>
 #include <cmath>
+#include <random>
 
 struct MouseState {
     double lastX = 0.0;
@@ -60,6 +61,44 @@ void updateCameraDirection(float yaw, float pitch, glm::vec3 &cameraFront){
                 * std::cos(glm::radians(pitch));
 
     cameraFront = glm::normalize(cameraFront);
+}
+
+std::vector<Vertex> readBinaryStl(std::string PATH){
+    std::vector<Vertex> data;
+    std::uint32_t count = 0;
+    std::ifstream file(PATH, std::ios::binary);
+
+    std::random_device rd;
+    std::mt19937 gen(rd());
+    std::uniform_real_distribution<float> dist(0.0f, 1.0f);
+
+    if (!file){
+        std::cout << "Failed to read file.";
+    }
+    else{
+        file.seekg(80);
+
+        file.read(reinterpret_cast<char*>(&count), sizeof(count));
+        for (int i = 0; i < count; i++){
+            glm::vec3 v1;
+            glm::vec3 v2;
+            glm::vec3 v3;
+
+            file.seekg(12, std::ios::cur); // Skip the normal.
+            file.read(reinterpret_cast<char*>(&v1), sizeof(v1));
+            file.read(reinterpret_cast<char*>(&v2), sizeof(v2));
+            file.read(reinterpret_cast<char*>(&v3), sizeof(v3));
+            file.seekg(2, std::ios::cur);
+            
+            glm::vec3 normal = glm::normalize(glm::cross(v2 - v1, v3 - v1));
+            glm::vec3 colour(dist(gen), dist(gen), dist(gen));
+            data.push_back({v1, colour, normal});
+            data.push_back({v2, colour, normal});
+            data.push_back({v3, colour, normal});
+        }
+    }
+
+    return data;
 }
 
 std::string readFile(std::string file_path){
@@ -223,6 +262,8 @@ int main() {
     glfwSetCursorPosCallback(window, mouse_callback);
     glfwSetInputMode(window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 
+    std::vector<Vertex> loadedVertices = readBinaryStl("C:/Users/user/Desktop/Project/3D Renderer/cube.stl");
+
     std::vector<Vertex> vertices = {
         // FRONT (+Z) - Red
         {{-0.5f, -0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
@@ -269,6 +310,11 @@ int main() {
         16, 17, 18,   18, 19, 16,  // Top
         20, 21, 22,   22, 23, 20   // Bottom
     };
+    
+    std::vector<unsigned int> indicesForLoaded;
+    for (unsigned int i = 0; i < loadedVertices.size(); i++){
+        indicesForLoaded.push_back(i);
+    }
 
     std::vector<centreAndRotationSpeed> cubeCentres = {
         {{-3.75f,  1.5f,  -4.0f},  1.0f},
@@ -295,7 +341,8 @@ int main() {
 
     {
         Mesh mesh(vertices, indices);
-    
+        Mesh loadedMesh(loadedVertices, indicesForLoaded);
+
     GLuint shaderProgram = createShaders();
     glUseProgram(shaderProgram);
 
@@ -381,6 +428,9 @@ int main() {
             glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated));
             mesh.draw();
         }
+
+        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(identity));
+        loadedMesh.draw();
 
         glfwSwapBuffers(window);
         glfwPollEvents();
