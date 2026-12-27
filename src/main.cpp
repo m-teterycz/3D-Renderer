@@ -97,7 +97,7 @@ std::vector<Vertex> readBinaryStl(std::string PATH){
             data.push_back({v3, colour, normal});
         }
     }
-
+    std::cout << count << std::endl;
     return data;
 }
 
@@ -150,8 +150,9 @@ void checkProgramLinked(GLuint ID){
 
 void handleInputs(GLFWwindow *window, float dt, glm::vec3 &cameraFront, glm::vec3 &cameraUp, glm::vec3 &cameraPos){
     glm::vec3 cameraRight = glm::normalize(glm::cross(cameraFront, cameraUp));
-    float camera_speed = 2.5f * dt;
     glm::vec3 movement(0.0f, 0.0f, 0.0f);
+    int multiplier = 1;
+
     if (glfwGetKey(window, GLFW_KEY_ESCAPE)){
         glfwSetWindowShouldClose(window, GLFW_TRUE);
     }
@@ -173,6 +174,11 @@ void handleInputs(GLFWwindow *window, float dt, glm::vec3 &cameraFront, glm::vec
     if (glfwGetKey(window, GLFW_KEY_LEFT_CONTROL)){
         movement -= cameraUp;
     }
+    if (glfwGetKey(window, GLFW_KEY_LEFT_SHIFT)){
+        multiplier = 10;
+    }
+
+    float camera_speed = 2.5f * dt * multiplier;
     if (glm::length(movement) > 0.0f){
         cameraPos += glm::normalize(movement) * camera_speed;
     }
@@ -262,7 +268,7 @@ int main() {
     glfwSetCursorPosCallback(window, mouse_callback);
     glfwSetInputMode(window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 
-    std::vector<Vertex> loadedVertices = readBinaryStl("C:/Users/user/Desktop/Project/3D Renderer/cube.stl");
+    std::vector<Vertex> loadedVertices = readBinaryStl("Stanford_Bunny.stl");
 
     std::vector<Vertex> vertices = {
         // FRONT (+Z) - Red
@@ -359,13 +365,19 @@ int main() {
     glm::vec3 lightDir(-0.5f, 1.0f, 1.0f);
 
     glm::mat4 identity(1.0f);
+    glm::mat4 stlRotation(1.0f);
     glm::mat4 rotation(1.0f);
+
+    stlRotation = glm::rotate(stlRotation, glm::radians(-90.0f), glm::vec3(1.0f, 0.0f, 0.0f));
+    stlRotation = glm::scale(stlRotation, glm::vec3(0.02f));
 
     float lastFrame = glfwGetTime();
     float yaw = -90.0f;
     float pitch = 0.0f;
     float sensitivity = 0.2f;
     float ambient = 0.2f;
+    int frames = 0;
+    double lastReport = glfwGetTime();
 
     glUseProgram(shaderProgram);
     while (!glfwWindowShouldClose(window)){
@@ -376,6 +388,14 @@ int main() {
         float dt = currentFrame - lastFrame;
         float lightSpeed = 2.0f * dt;
         lastFrame = currentFrame;
+
+        frames++;
+        double now = glfwGetTime();
+        if (now - lastReport >= 1.0){
+            std::cout << frames / (now - lastReport) << " FPS" << std::endl;
+            frames = 0;
+            lastReport = now;
+        }
 
         handleInputs(window, dt, cameraFront, cameraUp, cameraPos);
 
@@ -402,35 +422,19 @@ int main() {
 
         glUniformMatrix4fv(viewLocation, 1, GL_FALSE, glm::value_ptr(view));
 
-        if (glfwGetKey(window, GLFW_KEY_LEFT) == GLFW_PRESS)
-            lightDir.x -= lightSpeed;
-
-        if (glfwGetKey(window, GLFW_KEY_RIGHT) == GLFW_PRESS)
-            lightDir.x += lightSpeed;
-
-        if (glfwGetKey(window, GLFW_KEY_UP) == GLFW_PRESS)
-            lightDir.y += lightSpeed;
-
-        if (glfwGetKey(window, GLFW_KEY_DOWN) == GLFW_PRESS)
-            lightDir.y -= lightSpeed;
-
-        if (glfwGetKey(window, GLFW_KEY_Q) == GLFW_PRESS)
-            lightDir.z += lightSpeed;
-
-        if (glfwGetKey(window, GLFW_KEY_E) == GLFW_PRESS)
-            lightDir.z -= lightSpeed;
-
         glUniform3fv(lightDirLocation, 1, glm::value_ptr(lightDir));
         glUniform3fv(cameraLocation, 1, glm::value_ptr(cameraPos));
-
+        
         for (const auto& cube : cubeCentres){
             glm::mat4 translated = glm::translate(identity, cube.centre) * glm::rotate(rotation, currentFrame * cube.rotation, glm::vec3(0.0f, 1.0f, 0.0f));
             glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated));
             mesh.draw();
         }
 
-        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(identity));
+
+        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(stlRotation));
         loadedMesh.draw();
+
 
         glfwSwapBuffers(window);
         glfwPollEvents();
