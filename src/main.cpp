@@ -304,6 +304,7 @@ int main() {
     GLint modelLocation = glGetUniformLocation(shaderProgram, "model");
     GLint lightDirLocation = glGetUniformLocation(shaderProgram, "lightDir");
     GLint ambientLocation = glGetUniformLocation(shaderProgram, "ambient");
+    GLint cameraLocation = glGetUniformLocation(shaderProgram, "cameraPos");
 
     glm::vec3 cameraPos(0, 0, 3);
     glm::vec3 cameraFront(0, 0, -1);
@@ -326,6 +327,7 @@ int main() {
 
         float currentFrame = glfwGetTime();
         float dt = currentFrame - lastFrame;
+        float lightSpeed = 2.0f * dt;
         lastFrame = currentFrame;
 
         handleInputs(window, dt, cameraFront, cameraUp, cameraPos);
@@ -353,8 +355,6 @@ int main() {
 
         glUniformMatrix4fv(viewLocation, 1, GL_FALSE, glm::value_ptr(view));
 
-        float lightSpeed = 2.0f * dt;
-
         if (glfwGetKey(window, GLFW_KEY_LEFT) == GLFW_PRESS)
             lightDir.x -= lightSpeed;
 
@@ -374,6 +374,7 @@ int main() {
             lightDir.z -= lightSpeed;
 
         glUniform3fv(lightDirLocation, 1, glm::value_ptr(lightDir));
+        glUniform3fv(cameraLocation, 1, glm::value_ptr(cameraPos));
 
         for (const auto& cube : cubeCentres){
             glm::mat4 translated = glm::translate(identity, cube.centre) * glm::rotate(rotation, currentFrame * cube.rotation, glm::vec3(0.0f, 1.0f, 0.0f));

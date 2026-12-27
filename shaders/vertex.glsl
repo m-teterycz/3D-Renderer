@@ -6,6 +6,7 @@ layout(location = 2) in vec3 aNormal;
 
 out vec3 vertexColor;
 out vec3 Normal;
+out vec3 FragPos;
 
 uniform mat4 model;
 uniform mat4 view;
@@ -19,4 +20,5 @@ void main()
 
     mat3 normalMatrix = transpose(inverse(mat3(model)));
     Normal = normalize(normalMatrix * aNormal);
+    FragPos = vec3(model * vec4(aPos, 1.0));
 }

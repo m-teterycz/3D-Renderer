@@ -2,11 +2,13 @@
 
 in vec3 vertexColor;
 in vec3 Normal;
+in vec3 FragPos;
 
 out vec4 FragColor;
 
 uniform vec3 lightDir;
 uniform float ambient;
+uniform vec3 cameraPos;
 
 void main()
 {
@@ -18,5 +20,7 @@ void main()
     vec3 normalizedLightDir = normalize(lightDir);
     float diffuse = max(dot(normal, normalizedLightDir), 0.0);
     float lighting = ambient + diffuse * 0.75;
-    FragColor = vec4(vertexColor * lighting, 1.0);
+    vec3 viewDir = normalize(cameraPos - FragPos);
+    float reflection = pow(max(dot(reflect(-normalizedLightDir, normal), viewDir), 0.0), 32.0);
+    FragColor = vec4((vertexColor + reflection) * lighting, 1.0);
 }
