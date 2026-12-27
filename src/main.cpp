@@ -225,8 +225,8 @@ GLuint createShaders(){
     GLuint fragmentShaderID = glCreateShader(GL_FRAGMENT_SHADER);
     GLuint shaderProgram;
 
-    std::string vertexShaderSource = readFile("shaders/vertex.glsl");
-    std::string fragmentShaderSource = readFile("shaders/fragment.glsl");
+    std::string vertexShaderSource = readFile(ASSET_DIR "shaders/vertex.glsl");
+    std::string fragmentShaderSource = readFile(ASSET_DIR "shaders/fragment.glsl");
     const char* vertexShaderPtr = vertexShaderSource.c_str();
     const char* fragmentShaderPtr = fragmentShaderSource.c_str();
 
@@ -268,7 +268,7 @@ int main() {
     glfwSetCursorPosCallback(window, mouse_callback);
     glfwSetInputMode(window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 
-    std::vector<Vertex> loadedVertices = readBinaryStl("Stanford_Bunny.stl");
+    std::vector<Vertex> loadedVertices = readBinaryStl(ASSET_DIR "Stanford_Bunny.stl");
 
     std::vector<Vertex> vertices = {
         // FRONT (+Z) - Red
@@ -431,10 +431,8 @@ int main() {
             mesh.draw();
         }
 
-
         glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(stlRotation));
         loadedMesh.draw();
-
 
         glfwSwapBuffers(window);
         glfwPollEvents();

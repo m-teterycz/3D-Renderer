@@ -3,6 +3,8 @@ cmake_minimum_required(VERSION 3.20)
 
 project(Renderer LANGUAGES C CXX)
 
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
@@ -43,6 +45,8 @@ add_executable(Renderer
     src/mesh.cpp
     src/mesh.hpp
 )
+
+target_compile_definitions(Renderer PRIVATE "ASSET_DIR=\"${CMAKE_SOURCE_DIR}/\"")
 
 target_link_libraries(Renderer PRIVATE
     glfw
