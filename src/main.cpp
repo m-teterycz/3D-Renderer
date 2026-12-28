@@ -16,10 +16,10 @@
 #include <vector>
 #include <cmath>
 #include <random>
-#include <algorithm>
 #include <charconv>
 #include <array>
 #include <filesystem>
+#include <algorithm>
 
 struct MouseState {
     double lastX = 0.0;
@@ -29,11 +29,6 @@ struct MouseState {
     float yOffset = 0.0f;
 
     bool firstMouse = true;
-};
-
-struct centreAndRotationSpeed {
-    glm::vec3 centre = {0.0f, 0.0f, 0.0f};
-    float rotation = 0;
 };
 
 void framebuffer_size_callback(GLFWwindow*, int width, int height){
@@ -77,7 +72,7 @@ std::vector<Vertex> readBinaryStl(std::string PATH){
     std::uniform_real_distribution<float> dist(0.0f, 1.0f);
 
     if (!file){
-        std::cout << "Failed to read file.";
+        std::cout << "Failed to read file." << std::endl;
     }
     else{
         char skip[80];
@@ -338,7 +333,42 @@ GLuint createShaders(){
 
 }
 
-int main() {
+std::array<glm::vec3, 2> getBoundingBox(const std::vector<Vertex>& vertices){
+    if (vertices.size() == 0){
+        return std::array<glm::vec3, 2>{glm::vec3{}, glm::vec3{}};
+    }
+
+    glm::vec3 min = vertices[0].position;
+    glm::vec3 max = vertices[0].position;
+    for (const Vertex& vertex : vertices){
+        for (int i = 0; i < 3; i++){
+            if (vertex.position[i] < min[i]){
+                min[i] = vertex.position[i];
+            }
+            else if (vertex.position[i] > max[i]){
+                max[i] = vertex.position[i];
+            }
+        }
+    }
+    return {min, max};
+}
+
+glm::mat4 getModelMatrix(const std::array<glm::vec3, 2>& boundingBoxCoords, float size_to_fit, glm::mat4 &rotation){
+    glm::vec3 centre = glm::vec3{(boundingBoxCoords[0] + boundingBoxCoords[1]) / 2.0f};
+
+    float longest_side = std::max(boundingBoxCoords[1].x - boundingBoxCoords[0].x, boundingBoxCoords[1].y - boundingBoxCoords[0].y);
+    longest_side = std::max(longest_side, boundingBoxCoords[1].z - boundingBoxCoords[0].z);
+
+    if (longest_side <= 0){
+        std::cout << "Cannot divide by 0. getModelMatrix" << std::endl;
+        return glm::mat4(1.0f);
+    };
+
+    float scale = size_to_fit / longest_side;
+    return rotation * glm::scale(glm::mat4(1.0f), glm::vec3(scale)) * glm::translate(glm::mat4(1.0f), -centre) * glm::mat4(1.0f);
+}
+
+int main(int argc, char* argv[]) {
     int width = 1280;
     int height = 720;
     GLFWwindow* window = initWindow(width, height);
@@ -352,94 +382,24 @@ int main() {
     glfwSetCursorPosCallback(window, mouse_callback);
     glfwSetInputMode(window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 
-    std::vector<Vertex> loadedVertices = readStl(ASSET_DIR "Stanford_Bunny.stl");
-    std::vector<Vertex> loadedASCIIVertices = readStl(ASSET_DIR "ascii-cube.stl");
-
-    std::vector<Vertex> vertices = {
-        // FRONT (+Z) - Red
-        {{-0.5f, -0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
-        {{ 0.5f, -0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
-        {{ 0.5f,  0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
-        {{-0.5f,  0.5f,  0.5f}, {1, 0, 0}, { 0,  0,  1}},
-
-        // BACK (-Z) - Green
-        {{ 0.5f, -0.5f, -0.5f}, {0, 1, 0}, { 0,  0, -1}},
-        {{-0.5f, -0.5f, -0.5f}, {0, 1, 0}, { 0,  0, -1}},
-        {{-0.5f,  0.5f, -0.5f}, {0, 1, 0}, { 0,  0, -1}},
-        {{ 0.5f,  0.5f, -0.5f}, {0, 1, 0}, { 0,  0, -1}},
-
-        // RIGHT (+X) - Blue
-        {{ 0.5f, -0.5f,  0.5f}, {0, 0, 1}, { 1,  0,  0}},
-        {{ 0.5f, -0.5f, -0.5f}, {0, 0, 1}, { 1,  0,  0}},
-        {{ 0.5f,  0.5f, -0.5f}, {0, 0, 1}, { 1,  0,  0}},
-        {{ 0.5f,  0.5f,  0.5f}, {0, 0, 1}, { 1,  0,  0}},
-
-        // LEFT (-X) - Yellow
-        {{-0.5f, -0.5f, -0.5f}, {1, 1, 0}, {-1,  0,  0}},
-        {{-0.5f, -0.5f,  0.5f}, {1, 1, 0}, {-1,  0,  0}},
-        {{-0.5f,  0.5f,  0.5f}, {1, 1, 0}, {-1,  0,  0}},
-        {{-0.5f,  0.5f, -0.5f}, {1, 1, 0}, {-1,  0,  0}},
-
-        // TOP (+Y) - Magenta
-        {{-0.5f,  0.5f,  0.5f}, {1, 0, 1}, { 0,  1,  0}},
-        {{ 0.5f,  0.5f,  0.5f}, {1, 0, 1}, { 0,  1,  0}},
-        {{ 0.5f,  0.5f, -0.5f}, {1, 0, 1}, { 0,  1,  0}},
-        {{-0.5f,  0.5f, -0.5f}, {1, 0, 1}, { 0,  1,  0}},
-
-        // BOTTOM (-Y) - Cyan
-        {{-0.5f, -0.5f, -0.5f}, {0, 1, 1}, { 0, -1,  0}},
-        {{ 0.5f, -0.5f, -0.5f}, {0, 1, 1}, { 0, -1,  0}},
-        {{ 0.5f, -0.5f,  0.5f}, {0, 1, 1}, { 0, -1,  0}},
-        {{-0.5f, -0.5f,  0.5f}, {0, 1, 1}, { 0, -1,  0}}
-    };
-
-    std::vector<unsigned int> indices = {
-        0,  1,  2,    2,  3,  0,  // Front
-        4,  5,  6,    6,  7,  4,  // Back
-        8,  9, 10,   10, 11,  8,  // Right
-        12, 13, 14,   14, 15, 12,  // Left
-        16, 17, 18,   18, 19, 16,  // Top
-        20, 21, 22,   22, 23, 20   // Bottom
-    };
-    
-    std::vector<unsigned int> indicesForLoaded;
-    for (unsigned int i = 0; i < loadedVertices.size(); i++){
-        indicesForLoaded.push_back(i);
+    std::string PATH = (ASSET_DIR "Stanford_Bunny.stl");
+    if (argc == 2){
+        PATH = argv[1];
     }
 
-    std::vector<unsigned int> indicesForASCIILoaded;
-    for (unsigned int i = 0; i < loadedASCIIVertices.size(); i++){
-        indicesForASCIILoaded.push_back(i);
+    std::vector<Vertex> loadedVertices = readStl(PATH);
+    if (loadedVertices.size() == 0){
+        std::cout << "Failed to load vertices from: " << PATH << std::endl;
     }
-
-    std::vector<centreAndRotationSpeed> cubeCentres = {
-        {{-3.75f,  1.5f,  -4.0f},  1.0f},
-        {{-1.25f, -1.5f,  -4.0f}, -0.6f},
-        {{ 1.25f,  1.5f,  -4.0f},  1.8f},
-        {{ 3.75f, -1.5f,  -4.0f}, -1.3f},
-        {{-3.75f, -1.5f,  -7.0f},  0.4f},
-        {{-1.25f,  1.5f,  -7.0f}, -2.0f},
-        {{ 1.25f, -1.5f,  -7.0f},  0.9f},
-        {{ 3.75f,  1.5f,  -7.0f}, -0.3f},
-        {{-3.75f,  1.5f, -10.0f},  2.4f},
-        {{-1.25f, -1.5f, -10.0f}, -1.1f},
-        {{ 1.25f,  1.5f, -10.0f},  0.7f},
-        {{ 3.75f, -1.5f, -10.0f}, -1.7f},
-        {{-3.75f, -1.5f, -13.0f},  1.5f},
-        {{-1.25f,  1.5f, -13.0f}, -0.8f},
-        {{ 1.25f, -1.5f, -13.0f},  2.1f},
-        {{ 3.75f,  1.5f, -13.0f}, -1.4f},
-        {{-3.75f,  1.5f, -16.0f},  0.5f},
-        {{-1.25f, -1.5f, -16.0f}, -2.2f},
-        {{ 1.25f,  1.5f, -16.0f},  1.2f},
-        {{ 3.75f, -1.5f, -16.0f}, -0.9f}
-    };
+    else{
+        std::vector<unsigned int> indicesForLoaded;
+        for (unsigned int i = 0; i < loadedVertices.size(); i++){
+            indicesForLoaded.push_back(i);
+        }
 
     {
-        Mesh mesh(vertices, indices);
         Mesh loadedMesh(loadedVertices, indicesForLoaded);
-        Mesh ASCIILoadedMesh(loadedASCIIVertices, indicesForASCIILoaded);
-
+    
     GLuint shaderProgram = createShaders();
     glUseProgram(shaderProgram);
 
@@ -455,12 +415,11 @@ int main() {
     glm::vec3 cameraUp(0, 1, 0);
     glm::vec3 lightDir(-0.5f, 1.0f, 1.0f);
 
-    glm::mat4 identity(1.0f);
     glm::mat4 stlRotation(1.0f);
-    glm::mat4 rotation(1.0f);
 
     stlRotation = glm::rotate(stlRotation, glm::radians(-90.0f), glm::vec3(1.0f, 0.0f, 0.0f));
-    stlRotation = glm::scale(stlRotation, glm::vec3(0.02f));
+
+    glm::mat4 modelMatrixBinary = getModelMatrix(getBoundingBox(loadedVertices), 2.0f, stlRotation);
 
     float lastFrame = glfwGetTime();
     float yaw = -90.0f;
@@ -483,7 +442,6 @@ int main() {
         double now = glfwGetTime();
         if (now - lastReport >= 1.0){
             std::cout << frames / (now - lastReport) << " FPS" << std::endl;
-            std::cout << loadedASCIIVertices.size() << std::endl;
             frames = 0;
             lastReport = now;
         }
@@ -515,21 +473,13 @@ int main() {
 
         glUniform3fv(lightDirLocation, 1, glm::value_ptr(lightDir));
         glUniform3fv(cameraLocation, 1, glm::value_ptr(cameraPos));
-        
-        for (const auto& cube : cubeCentres){
-            glm::mat4 translated = glm::translate(identity, cube.centre) * glm::rotate(rotation, currentFrame * cube.rotation, glm::vec3(0.0f, 1.0f, 0.0f));
-            glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(translated));
-            mesh.draw();
-        }
 
-        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(stlRotation));
+        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(modelMatrixBinary));
         loadedMesh.draw();
-
-        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(stlRotation));
-        ASCIILoadedMesh.draw();
 
         glfwSwapBuffers(window);
         glfwPollEvents();
+    }
     }
     }
     glfwDestroyWindow(window);
