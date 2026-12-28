@@ -16,6 +16,10 @@
 #include <vector>
 #include <cmath>
 #include <random>
+#include <algorithm>
+#include <charconv>
+#include <array>
+#include <filesystem>
 
 struct MouseState {
     double lastX = 0.0;
@@ -76,19 +80,22 @@ std::vector<Vertex> readBinaryStl(std::string PATH){
         std::cout << "Failed to read file.";
     }
     else{
-        file.seekg(80);
+        char skip[80];
+        file.read(skip, 80); // skip the header.
 
         file.read(reinterpret_cast<char*>(&count), sizeof(count));
+        data.reserve(count * 3);
+
         for (int i = 0; i < count; i++){
             glm::vec3 v1;
             glm::vec3 v2;
             glm::vec3 v3;
 
-            file.seekg(12, std::ios::cur); // Skip the normal.
+            file.read(skip, 12); // skip the normal;
             file.read(reinterpret_cast<char*>(&v1), sizeof(v1));
             file.read(reinterpret_cast<char*>(&v2), sizeof(v2));
             file.read(reinterpret_cast<char*>(&v3), sizeof(v3));
-            file.seekg(2, std::ios::cur);
+            file.read(skip, 2);
             
             glm::vec3 normal = glm::normalize(glm::cross(v2 - v1, v3 - v1));
             glm::vec3 colour(dist(gen), dist(gen), dist(gen));
@@ -97,8 +104,85 @@ std::vector<Vertex> readBinaryStl(std::string PATH){
             data.push_back({v3, colour, normal});
         }
     }
-    std::cout << count << std::endl;
     return data;
+}
+
+std::vector<Vertex> readASCIIStl(std::string PATH){
+    std::vector<Vertex> data;
+    std::vector<glm::vec3> vertex_group;
+    std::ifstream file(PATH);
+
+    std::string line;
+    bool parse_ok = true;
+
+    std::random_device rd;
+    std::mt19937 gen(rd());
+    std::uniform_real_distribution<float> dist(0.0f, 1.0f);
+
+    if (!file.is_open()) {
+        std::cout << "Error: Could not open the file.\n";
+        return data;
+    }
+
+    while (std::getline(file, line)){
+        size_t start_index = line.find("vertex");
+        if (start_index != std::string::npos){
+            const char* start_p = line.data() + start_index + 6;
+            const char* end_p = line.data() + line.size();
+            std::array<float, 3> coords;
+            
+            for (int i = 0; i < 3; i++){
+                while (start_p < end_p && (*start_p == ' ' || *start_p == '\t')){
+                    start_p++;
+                }
+                auto result = std::from_chars(start_p, end_p, coords[i]);
+
+                if (result.ec != std::errc{}){
+                    parse_ok = false;
+                    break;
+                }
+
+                start_p = result.ptr;
+            }
+
+            vertex_group.push_back({coords[0], coords[1], coords[2]});
+            
+            if (vertex_group.size() == 3){
+                if (parse_ok){
+                    glm::vec3 normal = glm::normalize(glm::cross(vertex_group[1] - vertex_group[0], vertex_group[2] - vertex_group[0]));
+                    glm::vec3 colour(dist(gen), dist(gen), dist(gen));
+
+                    data.push_back({vertex_group[0], colour, normal});
+                    data.push_back({vertex_group[1], colour, normal});
+                    data.push_back({vertex_group[2], colour, normal});
+                }
+                vertex_group.clear();
+                parse_ok = true;
+            }
+        }
+    }
+    return data;
+}
+
+std::vector<Vertex> readStl(std::string PATH){
+    std::ifstream file(PATH, std::ios::binary);
+    std::uint32_t triangle_count = 0;
+
+    if (!file){
+        std::cout << "Failed to read the STL file. ";
+        return std::vector<Vertex>{};
+    }
+
+    char skip[80];
+    file.read(skip, 80);
+    file.read(reinterpret_cast<char*>(&triangle_count), sizeof(triangle_count));
+    std::uintmax_t expected_size = std::uintmax_t(triangle_count) * 50 + 84;
+    std::uintmax_t actual_size = std::filesystem::file_size(PATH);
+    
+    if (expected_size == actual_size){
+        return readBinaryStl(PATH);
+    }
+    return readASCIIStl(PATH);
 }
 
 std::string readFile(std::string file_path){
@@ -268,7 +352,8 @@ int main() {
     glfwSetCursorPosCallback(window, mouse_callback);
     glfwSetInputMode(window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 
-    std::vector<Vertex> loadedVertices = readBinaryStl(ASSET_DIR "Stanford_Bunny.stl");
+    std::vector<Vertex> loadedVertices = readStl(ASSET_DIR "Stanford_Bunny.stl");
+    std::vector<Vertex> loadedASCIIVertices = readStl(ASSET_DIR "ascii-cube.stl");
 
     std::vector<Vertex> vertices = {
         // FRONT (+Z) - Red
@@ -322,6 +407,11 @@ int main() {
         indicesForLoaded.push_back(i);
     }
 
+    std::vector<unsigned int> indicesForASCIILoaded;
+    for (unsigned int i = 0; i < loadedASCIIVertices.size(); i++){
+        indicesForASCIILoaded.push_back(i);
+    }
+
     std::vector<centreAndRotationSpeed> cubeCentres = {
         {{-3.75f,  1.5f,  -4.0f},  1.0f},
         {{-1.25f, -1.5f,  -4.0f}, -0.6f},
@@ -348,6 +438,7 @@ int main() {
     {
         Mesh mesh(vertices, indices);
         Mesh loadedMesh(loadedVertices, indicesForLoaded);
+        Mesh ASCIILoadedMesh(loadedASCIIVertices, indicesForASCIILoaded);
 
     GLuint shaderProgram = createShaders();
     glUseProgram(shaderProgram);
@@ -386,13 +477,13 @@ int main() {
 
         float currentFrame = glfwGetTime();
         float dt = currentFrame - lastFrame;
-        float lightSpeed = 2.0f * dt;
         lastFrame = currentFrame;
 
         frames++;
         double now = glfwGetTime();
         if (now - lastReport >= 1.0){
             std::cout << frames / (now - lastReport) << " FPS" << std::endl;
+            std::cout << loadedASCIIVertices.size() << std::endl;
             frames = 0;
             lastReport = now;
         }
@@ -433,6 +524,9 @@ int main() {
 
         glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(stlRotation));
         loadedMesh.draw();
+
+        glUniformMatrix4fv(modelLocation, 1, GL_FALSE, glm::value_ptr(stlRotation));
+        ASCIILoadedMesh.draw();
 
         glfwSwapBuffers(window);
         glfwPollEvents();
