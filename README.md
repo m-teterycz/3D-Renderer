@@ -1,16 +1,41 @@
 # 3D Renderer
 
-A small 3D renderer written in C++ and OpenGL 3.3, built to learn how graphics work.
+An STL model viewer written in C++ and OpenGL 3.3, built to learn how graphics work.
 
 ![Screenshot](screenshot.png)
 
 ## Features
 
+- Opens binary and ASCII STL files, using my own loaders
+- Centres and scales any model to fit on screen
 - Free-moving camera with mouse look
 - Phong lighting (ambient, diffuse and specular)
-- Spinning cubes, each with its own speed
-- My own loader for binary STL files, with normals calculated per triangle
-- Error messages for shader compile and link failures
+- Error messages for missing files and shader compile and link failures
+
+## Building
+
+Needs CMake 3.20+, a C++17 compiler and Git. GLFW and GLM are downloaded on the first build.
+
+```
+cmake -S . -B build
+cmake --build build
+```
+
+## Usage
+
+Open the default model (the Stanford Bunny):
+
+```
+.\build\Renderer.exe
+```
+
+Open your own file:
+
+```
+.\build\Renderer.exe path\to\model.stl
+```
+
+You can also drag an STL file onto `Renderer.exe` in File Explorer.
 
 ## Controls
 
@@ -22,32 +47,23 @@ A small 3D renderer written in C++ and OpenGL 3.3, built to learn how graphics w
 | Mouse | Look around |
 | Esc | Quit |
 
-## Building
+## Problems I solved
 
-Needs CMake 3.20+, a C++17 compiler and Git. GLFW and GLM are downloaded on the first build.
+**Slow binary loading.** I was using `seekg` to skip unused bytes, twice per triangle.
+Reading those bytes into a throwaway buffer took loading the bunny (112,402 triangles)
+from roughly 440 ms to under 70 ms. (In a seperate benchmark loading test)
 
-```
-cmake -S . -B build
-cmake --build build
-```
+**Slow ASCII loading.** Parsing each line with a string stream took about 3 seconds for
+the bunny. Switching to `std::from_chars` brought it to about 0.2 seconds. (In a seperate benchmark loading test)
 
-Run from the project folder, so the shaders and models are found:
-
-```
-.\build\Renderer.exe
-```
-
-## A problem I solved
-
-My mesh was being destroyed after `glfwTerminate()`, so it called OpenGL functions
-when there was no longer an OpenGL context. Putting it in its own scope means its
-destructor runs before the window is closed.
+**Crash-prone cleanup.** My mesh was being destroyed after `glfwTerminate()`, so it called
+OpenGL functions with no OpenGL context. Putting it in its own scope fixed this.
 
 ## Limitations and next steps
 
-- Text (ASCII) STL files are not supported yet
-- Models are not automatically centred or scaled
-- Share vertices and use instancing to draw many models faster
+- Colours are random per triangle
+- Flat shading only
+- Models are assumed to be Z-up
 
 ## Model credits
 

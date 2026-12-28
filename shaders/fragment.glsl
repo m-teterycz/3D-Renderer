@@ -22,5 +22,5 @@ void main()
     float lighting = ambient + diffuse * 0.75;
     vec3 viewDir = normalize(cameraPos - FragPos);
     float reflection = pow(max(dot(reflect(-normalizedLightDir, normal), viewDir), 0.0), 32.0);
-    FragColor = vec4((vertexColor + reflection) * lighting, 1.0);
+    FragColor = vec4(vertexColor * lighting + reflection, 1.0);
 }
